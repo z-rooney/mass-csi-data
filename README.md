@@ -4,4 +4,4 @@ Analysis done with help from Claude AI.
 
 All data publicly available from the Massachusetts Department of Elementary and Secondary Education (DESE).
 
-[Read my analysis and conclusion]
+[Read my analysis and conclusion](analysis.md)

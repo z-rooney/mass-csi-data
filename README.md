@@ -3,3 +3,5 @@ Reviewing data from Massachusetts to look at whether being designated as a CSI s
 Analysis done with help from Claude AI.
 
 All data publicly available from the Massachusetts Department of Elementary and Secondary Education (DESE).
+
+[Read my analysis and conclusion]

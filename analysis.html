@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>analys</title>
+<title>analysis</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -29,18 +29,18 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="analys_files/libs/clipboard/clipboard.min.js"></script>
-<script src="analys_files/libs/quarto-html/quarto.js" type="module"></script>
-<script src="analys_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="analys_files/libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="analys_files/libs/quarto-html/popper.min.js"></script>
-<script src="analys_files/libs/quarto-html/tippy.umd.min.js"></script>
-<script src="analys_files/libs/quarto-html/anchor.min.js"></script>
-<link href="analys_files/libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="analys_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="analys_files/libs/bootstrap/bootstrap.min.js"></script>
-<link href="analys_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="analys_files/libs/bootstrap/bootstrap-7a1ba01e1618e08d8f307002997fc2d6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="analysis_files/libs/clipboard/clipboard.min.js"></script>
+<script src="analysis_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="analysis_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="analysis_files/libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="analysis_files/libs/quarto-html/popper.min.js"></script>
+<script src="analysis_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="analysis_files/libs/quarto-html/anchor.min.js"></script>
+<link href="analysis_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="analysis_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="analysis_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="analysis_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="analysis_files/libs/bootstrap/bootstrap-7a1ba01e1618e08d8f307002997fc2d6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 
 
 </head>
@@ -198,6 +198,114 @@ ul.task-list li input[type="checkbox"] {
 <section id="running-the-regression-discontinuity-design" class="level2">
 <h2 class="anchored" data-anchor-id="running-the-regression-discontinuity-design">Running the Regression Discontinuity Design</h2>
 <p>I am brand new to R and regression discontinuity designs so I relied on Claude to get me started. It generated code for me, which I uploaded into Positron, and then I ran it line by line and added comments and reordered pieces of it as I went, using Claude to learn more about the syntax and elements of R throughout.</p>
+<p>The original Claude R file is in this project as <code>csi_rdd_elementary_claude.R</code>, my final edited version is <code>csi_rdd_elementary.R</code> and everything from the console from the first learning analysis session is saved as <code>analysis.txt</code></p>
+<p>I then went through my R file (the same one as above) and cleaned up my comments further to my preferences so that I felt I could return to it another time and read through it with decent understanding.</p>
+<p>Finally, I re-ran the analysis from my updated R file. Here is the code that I ran along with the ouputs:</p>
+<section id="setup" class="level3">
+<h3 class="anchored" data-anchor-id="setup">Setup</h3>
+<p>In the first step, I ran the block below to load the two libraries needed for the analysis, load my dataset, and create two new columns.</p>
+<pre><code>library(rdrobust)
+library(rddensity)
+
+data &lt;-read.csv("elementary_rdd_2025.csv", colClasses = c(org = "character"))
+
+data$x &lt;- -data$run
+data$gain &lt;- data$tgt_2026 - data$tgt_2025 
+
+table(below_cutoff = data$run &lt; 0, csi = data$csi_2025)</code></pre>
+<p>I then created a table to check that the cutoff between CSI and non-CSI designated schools was clean. The table below is an approximation of the output, given the limitations of Markdown table formatting, where <code>csi_0</code> indicates schools not designated as CSI and <code>csi_1</code> is schools that do have CSI designation.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>below_cutoff</th>
+<th>csi_0</th>
+<th>csi_1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>FALSE</td>
+<td>528</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>TRUE</td>
+<td>0</td>
+<td>15</td>
+</tr>
+</tbody>
+</table>
+<p>The counts show that there is a clean cutoff, with 15 schools holding CSI designation.</p>
+</section>
+<section id="generating-plots" class="level3">
+<h3 class="anchored" data-anchor-id="generating-plots">Generating Plots</h3>
+<p>Next, I generated plots for the true cutoff and the placebo version, which uses the same year academic data as a comparison.</p>
+<pre><code>rdplot(data$tgt_2026, data$x, c = 0, 
+       p = 1,
+       x.label = "Distance from CSI cutoff (CSI to the right)",
+       y.label = "2026 annual target %",
+       title = "True Cutoff")
+rdplot(data$tgt_2025, data$x, c = 0, 
+       p = 1,
+       x.label = "Distance from CSI cutoff (CSI to the right)",
+       y.label = "2025 annual target %",
+       title = "Placebo")</code></pre>
+<p>These plots generated like so:</p>
+<p><img src="images/true-cutoff-p1.png" class="img-fluid" alt="true cutoff plot with p set to 1"> <img src="images/placebo-p1.png" class="img-fluid" alt="placebo plot with p set to 1"></p>
+<p>I did try changing the p values, however doing so did not remove or materially alter the jump at zero. Here is an example with <code>p = 2</code> for the true cutoff plot:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/true-cutoff-p2.png" class="img-fluid figure-img"></p>
+<figcaption>true cutoff plot with p set to 2</figcaption>
+</figure>
+</div>
+<p>While there is a jump visible in the True Cutoff plot, there is also a jump visible in the placebo plot.</p>
+<p><strong>Given that we don’t have prior year data about CSI designation, this is difficult to interpret at this point.</strong></p>
+</section>
+<section id="estimates" class="level3">
+<h3 class="anchored" data-anchor-id="estimates">Estimates</h3>
+<p>This is where my knowledge of regression discontinuity designs gets shaky, to be honest. Here is the code I ran and the outputs:</p>
+<section id="estimate-for-the-true-cutoff" class="level4">
+<h4 class="anchored" data-anchor-id="estimate-for-the-true-cutoff">Estimate for the True Cutoff</h4>
+<pre><code>summary(rdrobust(data$tgt_2026, data$x, c = 0))</code></pre>
+</section>
+<section id="estimate-for-the-placebo" class="level4">
+<h4 class="anchored" data-anchor-id="estimate-for-the-placebo">Estimate for the Placebo</h4>
+<pre><code>summary(rdrobust(data$tgt_2025, data$x, c = 0))</code></pre>
+</section>
+<section id="estimate-for-the-gain" class="level4">
+<h4 class="anchored" data-anchor-id="estimate-for-the-gain">Estimate For the Gain</h4>
+<p>This one is asking about whether CSI schools changed more from 2025 to 2026.</p>
+<pre><code>summary(rdrobust(data$gain, data$x, c = 0))</code></pre>
+</section>
+</section>
+<section id="final-checks" class="level3">
+<h3 class="anchored" data-anchor-id="final-checks">Final Checks</h3>
+<p>The last two pieces are checks about if the results change with different bandwiths, and a check on the density to see if the placement of schools on either side of the cutoff was likely manipulated.</p>
+<section id="bandwidths" class="level4">
+<h4 class="anchored" data-anchor-id="bandwidths">Bandwidths</h4>
+<p>The bandwidth check code is different from everything else, in that it is a loop that runs through the rdrobust function four times, each with a different bandwidth setting:</p>
+<pre><code>for (h in c(4, 6, 8, 10)) {
+  r &lt;- rdrobust(data$tgt_2026, data$x, c = 0, h = h)
+  cat("h =", h, " est =", round(r$coef[1], 2),
+      " robust p =", round(r$pv[3], 3),
+      " N left/right =", r$N_h, "\n")
+}</code></pre>
+<p>Here is the output: | bandwidth | estimate | p-value | N left/ right | | — | — | — | — | | 4 | -6.53 | 0.688 | 23/8 | | 6 | -0.54 | 0.762 | 38/10 | | 8 | -0.7 | 0.912 | 54/13 | | 10 | 0.08 | 0.928 | 64/15 |</p>
+<p><em>Note: Bandwidth is the <em>h</em> value and only schools within ±h points of the cutoff value of 0 are included in each estimate. The estimate is the jump in the cutoff in percentage points, CSI minus non-CSI. N left/ right is the number of non-CSI and CSI schools included inside the bandwidth.</em></p>
+<p>This tells me that there is <strong>no evidence of an effect on outcomes from CSI designation</strong>.</p>
+</section>
+<section id="density" class="level4">
+<h4 class="anchored" data-anchor-id="density">Density</h4>
+<p>The density check code is:</p>
+<pre><code>summary(rddensity(X = data$x, c = 0))</code></pre>
+<p>The headline here is that the p-value from the density check is <strong>0.0402</strong>, which is borderline and could be caused by the small sample size and/or the exclusion of middle schools from the sample. It might be worth running this analysis using all K-8 schools.</p>
+</section>
+</section>
+</section>
+<section id="conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
+<p>Based on the available data, there is no evidence that CSI has an effect on Massachusetts’ elementary schools academic achievement outcomes as measured by their accountability system.</p>
 </section>
 <section id="limitations" class="level2">
 <h2 class="anchored" data-anchor-id="limitations">Limitations</h2>

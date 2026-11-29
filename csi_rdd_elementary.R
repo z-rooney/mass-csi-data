@@ -46,7 +46,7 @@ table(below_cutoff = data$run < 0, csi = data$csi_2025)
 ## for example nbins = c(25, 5),
 
 rdplot(data$tgt_2026, data$x, c = 0, 
-       p = 1,
+       p = 2,
        x.label = "Distance from CSI cutoff (CSI to the right)",
        y.label = "2026 annual target %",
        title = "True Cutoff")
@@ -54,7 +54,7 @@ rdplot(data$tgt_2026, data$x, c = 0,
 # tested nbins changes, no major impact
 
 rdplot(data$tgt_2025, data$x, c = 0, 
-       p = 1,
+       p = 2,
        x.label = "Distance from CSI cutoff (CSI to the right)",
        y.label = "2025 annual target %",
        title = "Placebo")

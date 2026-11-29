@@ -1,0 +1,521 @@
+# R 4.6.2 started.
+# 
+# R version 4.6.2 (2026-10-29) -- "Diversified Portfolio"
+# Copyright (C) 2026 The R Foundation for Statistical Computing
+# Platform: aarch64-apple-darwin23
+# 
+# R is free software and comes with ABSOLUTELY NO WARRANTY.
+# You are welcome to redistribute it under certain conditions.
+# Type 'license()' or 'licence()' for distribution details.
+# 
+#   Natural language support but running in an English locale
+# 
+# R is a collaborative project with many contributors.
+# Type 'contributors()' for more information and
+# 'citation()' on how to cite R or R packages in publications.
+# 
+# Type 'demo()' for some demos, 'help()' for on-line help, or
+# 'help.start()' for an HTML browser interface to help.
+# Type 'q()' to quit R.
+# 
+install.packages(c("rdrobust","rddensity","ggplot2"))
+# also installing the dependencies ‘glue’, ‘cpp11’, ‘farver’, ‘labeling’, ‘R6’, ‘RColorBrewer’, ‘viridisLite’, ‘lpdensity’, ‘cli’, ‘gtable’, ‘isoband’, ‘lifecycle’, ‘rlang’, ‘S7’, ‘scales’, ‘vctrs’, ‘withr’
+# 
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/glue_1.8.1.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/cpp11_0.5.5.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/farver_2.1.2.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/labeling_0.4.3.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/R6_2.6.1.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/RColorBrewer_1.1-3.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/viridisLite_0.4.3.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/lpdensity_3.0.1.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/cli_3.6.6.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/gtable_0.3.6.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/isoband_0.3.0.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/lifecycle_1.0.5.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/rlang_1.3.0.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/S7_1.0.0.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/scales_1.4.0.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/vctrs_0.7.3.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/withr_3.0.3.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/rdrobust_4.1.2.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/rddensity_3.0.tgz'
+# trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/ggplot2_4.0.4.tgz'
+# package ‘S7’ successfully unpacked and SHA256 sums checked
+# package ‘rdrobust’ successfully unpacked and SHA256 sums checked
+# package ‘ggplot2’ successfully unpacked and SHA256 sums checked
+# 
+# The downloaded binary packages are in
+# 	/var/folders/kr/dxz388ks3gb_54kn63dw79wh0000gn/T//RtmpGboKvD/downloaded_packages
+read.csv("elementary_rdd_2025.csv", colClasses = c(org = "character"))
+#         org                                  name        district type_2025         title1
+# 1  01370040                      Kelly Elementary         Holyoke        ES Title I School
+# 2  01370070                  H.B. Lawrence School         Holyoke        ES Title I School
+# 3  02770005                       Charlton Street     Southbridge        ES Title I School
+# 4  02810120                               Lincoln     Springfield        ES Title I School
+# 5  01490040                       Francis M Leahy        Lawrence        ES Title I School
+# 6  00440001          Dr W Arnone Community School        Brockton        ES Title I School
+# 7  02810045                    William N. DeBerry     Springfield        ES Title I School
+# 8  01490022                   Gerard A. Guilmette        Lawrence        ES Title I School
+# 9  01490048              Oliver Elementary School        Lawrence        ES Title I School
+# 10 02770020                           West Street     Southbridge        ES Title I School
+# 11 00350390          Blackstone Elementary School          Boston        ES Title I School
+# 12 02810025                            Brightwood     Springfield        ES Title I School
+# 13 01000055              Harmony Grove Elementary      Framingham        ES Title I School
+# 14 01490009                  Arlington Elementary        Lawrence        ES Title I School
+# 15 00350072               Ellis Elementary School          Boston        ES Title I School
+# 16 00350376                King Elementary School          Boston        ES Title I School
+# 17 02360105              Silvio O Conte Community      Pittsfield        ES Title I School
+# 18 00350366             Russell Elementary School          Boston        ES Title I School
+# 19 00970340               McKay Elementary School       Fitchburg        ES Title I School
+# 20 01370060          Maurice A Donahue Elementary         Holyoke        ES Title I School
+# 21 01370025  Morgan Full Service Community School         Holyoke        ES Title I School
+# 22 00350298                Clap Elementary School          Boston        ES Title I School
+# 23 01000035                   Barbieri Elementary      Framingham        ES Title I School
+# 24 02010045               Sgt Wm H Carney Academy     New Bedford        ES Title I School
+# 25 02010050                       John B Devalles     New Bedford        ES Title I School
+# 26 00440055             Gilmore Elementary School        Brockton        ES Title I School
+# 27 02360065                                Crosby      Pittsfield        ES Title I School
+# 28 01630035                     Cobbet Elementary            Lynn        ES Title I School
+# 29 01630060                               Ingalls            Lynn        ES Title I School
+# 30 00350268               Dever Elementary School          Boston        ES Title I School
+# 31 00440078                       Oscar F Raymond        Brockton        ES Title I School
+# 32 02810085              Benjamin Swan Elementary     Springfield        ES Title I School
+# 33 03480115                        Grafton Street       Worcester        ES Title I School
+# 34 01370045                  E N White Elementary         Holyoke        ES Title I School
+# 35 02360055          Morningside Community School      Pittsfield        ES Title I School
+# 36 03480053                             City View       Worcester        ES Title I School
+# 37 02010010                      Charles S Ashley     New Bedford        ES Title I School
+# 38 03480052 Worcester Dual Language Magnet School       Worcester        ES Title I School
+# 39 01030001             Gardner Elementary School         Gardner        ES Title I School
+# 40 01630040                          Wm P Connery            Lynn        ES Title I School
+# 41 01000050              Miriam F McCarthy School      Framingham        ES Title I School
+# 42 00950065                      William S Greene      Fall River        ES Title I School
+# 43 00350122              Conley Elementary School          Boston        ES Title I School
+# 44 00440110                                Downey        Brockton        ES Title I School
+# 45 02010078                       Hayden/McFadden     New Bedford        ES Title I School
+# 46 00440010                            Brookfield        Brockton        ES Title I School
+# 47 03480030                      Woodland Academy       Worcester        ES Title I School
+# 48 01000006                                Brophy      Framingham        ES Title I School
+# 49 01700025                                Richer     Marlborough        ES Title I School
+# 50 00350375              Edison Elementary School          Boston        ES Title I School
+# 51 02010070     Irwin M. Jacobs Elementary School     New Bedford        ES Title I School
+# 52 06150020     Athol Community Elementary School Athol-Royalston        ES Title I School
+# 53 03480240                     Union Hill School       Worcester        ES Title I School
+# 54 00350014         Shaw-Taylor Elementary School          Boston        ES Title I School
+# 55 00440045                               Hancock        Brockton        ES Title I School
+# 56 01140035                         Newton School      Greenfield        ES Title I School
+# 57 00570035            George F. Kelly Elementary         Chelsea        ES Title I School
+# 58 02010125                       Thomas R Rodman     New Bedford        ES Title I School
+# 59 02010075                      Ellen R Hathaway     New Bedford        ES Title I School
+# 60 03480055                    Clark St Community       Worcester        ES Title I School
+# 61 00610050                   Fairview Elementary        Chicopee        ES Title I School
+# 62 01630005          Washington Elementary School            Lynn        ES Title I School
+# 63 00350304               Mason Elementary School          Boston        ES Title I School
+# 64 03480280                    Vernon Hill School       Worcester        ES Title I School
+# 65 01370015         Lt Elmer J McMahon Elementary         Holyoke        ES Title I School
+# 66 00350328               Kenny Elementary School          Boston        ES Title I School
+# 67 03480035                       Burncoat Street       Worcester        ES Title I School
+# 68 02930015   James L. Mulcahey Elementary School         Taunton        ES Title I School
+# 69 00570040         Frank M Sokolowski Elementary         Chelsea        ES Title I School
+# 70 01600015                            Greenhalge          Lowell        ES Title I School
+# 71 01630045                        E J Harrington            Lynn        ES Title I School
+#    csi_2025 index_2025 pctile_2025      run below tgt_2025 tgt_2026 index_2026 pctile_2026
+# 1         1    2.54000           1 -8.60750     1       40       63    2.88500           1
+# 2         1    3.08000           1 -8.06750     1       37       40    6.57000           2
+# 3         1    3.74625           1 -7.40125     1       42       85    5.55000           1
+# 4         1    4.74000           1 -6.40750     1       60       36    4.81000           1
+# 5         1    5.09500           2 -6.05250     1       63       54    6.03500           1
+# 6         1    6.21000           2 -4.93750     1       61       56    7.54000           2
+# 7         1    6.25000           2 -4.89750     1       40       77   16.01500           8
+# 8         1    7.36000           2 -3.78750     1       50       43    7.82000           2
+# 9         1    7.94500           2 -3.20250     1       57       49    6.77500           2
+# 10        1    8.13500           3 -3.01250     1       49       63   10.88500           4
+# 11        1    8.59500           3 -2.55250     1       59       86   15.67000           8
+# 12        1    9.50500           3 -1.64250     1       43       72   14.74000           7
+# 13        1   10.31000           4 -0.83750     1       63       39    8.59500           2
+# 14        1   10.53000           4 -0.61750     1       39       26    7.33500           2
+# 15        1   10.85500           4 -0.29250     1       39       72   20.58500          13
+# 16        0   11.57500           5  0.42750     0       37       68    9.49000           3
+# 17        0   11.94500           5  0.79750     0       42       13    8.71000           3
+# 18        0   12.20500           5  1.05750     0       19       65   21.29500          14
+# 19        0   12.26500           5  1.11750     0       48       65   14.17500           6
+# 20        0   12.62000           5  1.47250     0       46       78   17.06000          10
+# 21        0   12.72000           5  1.57250     0       59       58   13.67500           6
+# 22        0   13.14250           6  1.99500     0       17       49   18.18500          10
+# 23        0   13.34000           6  2.19250     0       56       42    9.91500           3
+# 24        0   13.38500           6  2.23750     0       41       40   14.39500           7
+# 25        0   13.49500           6  2.34750     0       48       16   15.43500           8
+# 26        0   13.82500           6  2.67750     0       52       52   12.26000           5
+# 27        0   13.93375           6  2.78625     0       38       56   21.26000          13
+# 28        0   13.97500           6  2.82750     0       48       58   15.06500           7
+# 29        0   14.30500           6  3.15750     0       53       56   11.10500           4
+# 30        0   14.33000           6  3.18250     0       78       65   26.07000          19
+# 31        0   14.35500           7  3.20750     0       63       59   16.04500           9
+# 32        0   14.48000           7  3.33250     0       40       89   20.05000          12
+# 33        0   14.68000           7  3.53250     0       51       40   13.40000           6
+# 34        0   14.70000           7  3.55250     0       47       38   13.80000           6
+# 35        0   14.76500           7  3.61750     0       51       37   12.75000           5
+# 36        0   14.80000           7  3.65250     0       37       73   14.09000           6
+# 37        0   15.09000           8  3.94250     0       39       74   21.81000          14
+# 38        0   15.11000           8  3.96250     0       38       80   20.51500          13
+# 39        0   15.15500           8  4.00750     0       24       73   13.86500           6
+# 40        0   15.30500           8  4.15750     0       68       48   11.12500           4
+# 41        0   15.31500           8  4.16750     0       60       35   11.63000           4
+# 42        0   15.46000           8  4.31250     0       52       41   16.27500           9
+# 43        0   15.51000           8  4.36250     0       36       76   19.79500          12
+# 44        0   15.59000           8  4.44250     0       53       58   13.86500           6
+# 45        0   15.93500           8  4.78750     0       30       67   19.08000          11
+# 46        0   16.03000           9  4.88250     0       26       77   18.60000          11
+# 47        0   16.04500           9  4.89750     0       48       51   15.94000           8
+# 48        0   16.16000           9  5.01250     0       67       25   14.05500           6
+# 49        0   16.22500           9  5.07750     0       14       83   23.73500          16
+# 50        0   16.80000           9  5.65250     0       53       69   18.78000          11
+# 51        0   16.83500           9  5.68750     0       56       36   11.98500           5
+# 52        0   16.89125          10  5.74375     0       22       18   12.55250           5
+# 53        0   16.96500          10  5.81750     0       33       62   19.06000          11
+# 54        0   17.20000          10  6.05250     0       28       55   13.54000           6
+# 55        0   17.39500          10  6.24750     0       49       30   15.74500           8
+# 56        0   17.48500          10  6.33750     0       15       36   12.95375           5
+# 57        0   17.58000          10  6.43250     0       46       73   25.56000          19
+# 58        0   17.74000          10  6.59250     0       10        8   12.29500           5
+# 59        0   17.80500          11  6.65750     0       35       92   31.87000          26
+# 60        0   17.82000          11  6.67250     0       63       39   14.59500           7
+# 61        0   17.84000          11  6.69250     0       42       40   17.29625          10
+# 62        0   17.88000          11  6.73250     0       67       31   13.34500           6
+# 63        0   17.91000          11  6.76250     0       56       92   24.25000          17
+# 64        0   18.01000          11  6.86250     0       47       48   15.87000           8
+# 65        0   18.26000          11  7.11250     0       61       81   23.82500          16
+# 66        0   18.65500          11  7.50750     0       67       50   19.89000          12
+# 67        0   18.83000          12  7.68250     0       47       63   22.73000          15
+# 68        0   18.86500          12  7.71750     0       55       56   26.46500          19
+# 69        0   18.94500          12  7.79750     0       39       63   21.08000          13
+# 70        0   19.49000          12  8.34250     0       74       81   22.97000          15
+# 71        0   19.96000          12  8.81250     0       39       38   15.23000           7
+#  [ reached 'max' / getOption("max.print") -- omitted 472 rows ]
+d$x <- -d$run
+# Error:
+# ! object 'd' not found
+d$gain <- d$tgt_2026 - d$tgt_2025
+# Error:
+# ! object 'd' not found
+d <-read.csv("elementary_rdd_2025.csv", colClasses = c(org = "character"))
+d$x <- -d$run
+d$gain <- d$tgt_2026 - d$tgt_2025
+table(below_cutoff = d$run < 0, csi = d$csi_2025)
+#             csi
+# below_cutoff   0   1
+#        FALSE 528   0
+#        TRUE    0  15
+ls(); file.exists("elementary_rdd_2025.csv"); getwd()
+# [1] "d"        "vignette"
+# [1] TRUE
+# [1] "/Users/zoerooney/Documents/GitHub/mass-csi-data"
+d <-read.csv("elementary_rdd_2025.csv", colClasses = c(org = "character"))
+d$x <- -d$run
+d$gain <- d$tgt_2026 - d$tgt_2025
+table(below_cutoff = d$run < 0, csi = d$csi_2025)
+#             csi
+# below_cutoff   0   1
+#        FALSE 528   0
+#        TRUE    0  15
+c(rdrobust = requireNamespace("rdrobust", quietly = TRUE), rdplot_pkg = requireNamespace("rdplot", quietly = TRUE), rddensity = requireNamespace("rddensity", quietly = TRUE)); "package:rdrobust" %in% search(); exists("rdplot")
+#   rdrobust rdplot_pkg  rddensity 
+#       TRUE      FALSE       TRUE 
+# [1] FALSE
+# [1] FALSE
+library(rdrobust)
+library(rddensity)
+rdplot(d$tgt_2026, d$x, c = 0, p = 1,
+       x.label = "Distance from CSI cutoff (CSI to the right)",
+       y.label = "2026 annual target %")
+rdplot(d$tgt_2026, d$x, c = 0, p = 2,
+       x.label = "Distance from CSI cutoff (CSI to the right)",
+       y.label = "2026 annual target %")
+rdplot(d$tgt_2026, d$x, c = 0, p = 1,
+       x.label = "Distance from CSI cutoff (CSI to the right)",
+       y.label = "2026 annual target %")
+a <- tools::Rd_db("rdrobust")[["rdplot.Rd"]]; txt <- capture.output(tools::Rd2txt(a)); cat(grep("^ *p:|nbins:", txt, value=TRUE), sep="\n"); i <- grep("^ *p:", txt); cat(txt[i:(i+3)], sep="\n"); packageVersion("rdrobust")
+#        p: specifies the order of the global-polynomial used to
+#    nbins: specifies the number of bins used to the left of the cutoff,
+#        p: order of the global polynomial used.
+#        p: specifies the order of the global-polynomial used to
+#           approximate the population conditional mean functions for
+#           control and treated units; default is ‘p = 4’.
+# 
+# Warning message:
+# In i:(i + 3) : numerical expression has 2 elements: only the first used
+# [1] ‘4.1.2’
+rdplot(d$tgt_2026, d$x, c = 0, p = 1,
+       nbins = c(10, 5),
+       x.label = "Distance from CSI cutoff (CSI to the right)",
+       y.label = "2026 annual target %")
+print(last.warning)
+# $`numerical expression has 2 elements: only the first used`
+# i:(i + 3)
+# 
+local({ w <- character(); pdf(NULL); on.exit(dev.off())
+  withCallingHandlers(invisible(capture.output(rdplot(d$tgt_2026, d$x, c = 0, p = 1, nbins = c(20, 5)))),
+    warning = function(cnd) { w <<- c(w, conditionMessage(cnd)); invokeRestart("muffleWarning") })
+  if (length(w)) w else "no warnings from rdplot" })
+# [1] "no warnings from rdplot"
+rdplot(d$tgt_2026, d$x, c = 0, p = 1,
+       nbins = c(20, 5),
+       x.label = "Distance from CSI cutoff (CSI to the right)",
+       y.label = "2026 annual target %")
+rdplot(d$tgt_2026, d$x, c = 0, p = 1,
+       nbins = c(15, 2),
+       x.label = "Distance from CSI cutoff (CSI to the right)",
+       y.label = "2026 annual target %")
+rdplot(d$tgt_2026, d$x, c = 0, p = 1,
+       nbins = c(2, 15),
+       x.label = "Distance from CSI cutoff (CSI to the right)",
+       y.label = "2026 annual target %")
+rdplot(d$tgt_2026, d$x, c = 0, p = 1,
+       x.label = "Distance from CSI cutoff (CSI to the right)",
+       y.label = "2026 annual target %")
+rdplot(d$tgt_2025, d$x, c = 0, p = 1,
+       x.label = "Distance from CSI cutoff (CSI to the right)",
+       y.label = "2025 annual target % (placebo: no jump expected)")
+rdplot(d$tgt_2025, d$x, c = 0, p = 2,
+       x.label = "Distance from CSI cutoff (CSI to the right)",
+       y.label = "2025 annual target % (placebo: no jump expected)")
+summary(rdrobust(d$tgt_2026, d$x, c = 0))
+# Call: rdrobust
+# 
+# Sharp RD estimates using local polynomial regression.
+# 
+# Number of Obs.                  543
+# BW type                       mserd
+# Kernel                   Triangular
+# VCE method                       NN
+# 
+#                                Left        Right
+# Number of Obs.                  528           15
+# Eff. Number of Obs.              39           11
+# Order est. (p)                    1            1
+# Order bias (q)                    2            2
+# BW est. (h)                   6.199        6.199
+# BW bias (b)                   8.506        8.506
+# rho (h/b)                     0.729        0.729
+# Unique Obs.                     525           15
+# 
+# =====================================================================
+#                    Point    Robust Inference
+#                 Estimate         z     P>|z|      [ 95% C.I. ]       
+# ---------------------------------------------------------------------
+#      RD Effect    -0.544    -0.081     0.935   [-47.731 , 43.938]    
+# =====================================================================
+summary(rdrobust(d$tgt_2025, d$x, c = 0))   # placebo
+# Call: rdrobust
+# 
+# Sharp RD estimates using local polynomial regression.
+# 
+# Number of Obs.                  543
+# BW type                       mserd
+# Kernel                   Triangular
+# VCE method                       NN
+# 
+#                                Left        Right
+# Number of Obs.                  528           15
+# Eff. Number of Obs.              26            8
+# Order est. (p)                    1            1
+# Order bias (q)                    2            2
+# BW est. (h)                   4.292        4.292
+# BW bias (b)                   6.345        6.345
+# rho (h/b)                     0.676        0.676
+# Unique Obs.                     525           15
+# 
+# =====================================================================
+#                    Point    Robust Inference
+#                 Estimate         z     P>|z|      [ 95% C.I. ]       
+# ---------------------------------------------------------------------
+#      RD Effect     7.968     1.037     0.300   [-10.773 , 34.958]    
+# =====================================================================
+summary(rdrobust(d$gain,     d$x, c = 0))   # change score
+# Call: rdrobust
+# 
+# Sharp RD estimates using local polynomial regression.
+# 
+# Number of Obs.                  543
+# BW type                       mserd
+# Kernel                   Triangular
+# VCE method                       NN
+# 
+#                                Left        Right
+# Number of Obs.                  528           15
+# Eff. Number of Obs.              38           10
+# Order est. (p)                    1            1
+# Order bias (q)                    2            2
+# BW est. (h)                   5.878        5.878
+# BW bias (b)                   7.862        7.862
+# rho (h/b)                     0.748        0.748
+# Unique Obs.                     525           15
+# 
+# =====================================================================
+#                    Point    Robust Inference
+#                 Estimate         z     P>|z|      [ 95% C.I. ]       
+# ---------------------------------------------------------------------
+#      RD Effect    -5.743    -0.334     0.739   [-68.424 , 48.521]    
+# =====================================================================
+summary(rdrobust(d$tgt_2026, d$x, c = 0))
+summary(rdrobust(d$tgt_2025, d$x, c = 0))
+summary(rdrobust(d$gain,     d$x, c = 0))
+# Call: rdrobust
+# 
+# Sharp RD estimates using local polynomial regression.
+# 
+# Number of Obs.                  543
+# BW type                       mserd
+# Kernel                   Triangular
+# VCE method                       NN
+# 
+#                                Left        Right
+# Number of Obs.                  528           15
+# Eff. Number of Obs.              39           11
+# Order est. (p)                    1            1
+# Order bias (q)                    2            2
+# BW est. (h)                   6.199        6.199
+# BW bias (b)                   8.506        8.506
+# rho (h/b)                     0.729        0.729
+# Unique Obs.                     525           15
+# 
+# =====================================================================
+#                    Point    Robust Inference
+#                 Estimate         z     P>|z|      [ 95% C.I. ]       
+# ---------------------------------------------------------------------
+#      RD Effect    -0.544    -0.081     0.935   [-47.731 , 43.938]    
+# =====================================================================
+# Call: rdrobust
+# 
+# Sharp RD estimates using local polynomial regression.
+# 
+# Number of Obs.                  543
+# BW type                       mserd
+# Kernel                   Triangular
+# VCE method                       NN
+# 
+#                                Left        Right
+# Number of Obs.                  528           15
+# Eff. Number of Obs.              26            8
+# Order est. (p)                    1            1
+# Order bias (q)                    2            2
+# BW est. (h)                   4.292        4.292
+# BW bias (b)                   6.345        6.345
+# rho (h/b)                     0.676        0.676
+# Unique Obs.                     525           15
+# 
+# =====================================================================
+#                    Point    Robust Inference
+#                 Estimate         z     P>|z|      [ 95% C.I. ]       
+# ---------------------------------------------------------------------
+#      RD Effect     7.968     1.037     0.300   [-10.773 , 34.958]    
+# =====================================================================
+# Call: rdrobust
+# 
+# Sharp RD estimates using local polynomial regression.
+# 
+# Number of Obs.                  543
+# BW type                       mserd
+# Kernel                   Triangular
+# VCE method                       NN
+# 
+#                                Left        Right
+# Number of Obs.                  528           15
+# Eff. Number of Obs.              38           10
+# Order est. (p)                    1            1
+# Order bias (q)                    2            2
+# BW est. (h)                   5.878        5.878
+# BW bias (b)                   7.862        7.862
+# rho (h/b)                     0.748        0.748
+# Unique Obs.                     525           15
+# 
+# =====================================================================
+#                    Point    Robust Inference
+#                 Estimate         z     P>|z|      [ 95% C.I. ]       
+# ---------------------------------------------------------------------
+#      RD Effect    -5.743    -0.334     0.739   [-68.424 , 48.521]    
+# =====================================================================
+summary(rddensity(X = d$x, c = 0))
+# 
+# Manipulation testing using local polynomial density estimation.
+# 
+# Number of obs =       543
+# Model =               unrestricted
+# Kernel =              triangular
+# BW method =           estimated
+# VCE method =          jackknife
+# 
+# c = 0                 Left of c           Right of c          
+# Number of obs         528                 15                  
+# Eff. Number of obs    146                 15                  
+# Order est. (p)        2                   2                   
+# Order bias (q)        3                   3                   
+# BW est. (h)           19.873              19.873              
+# 
+# Method                T                   P > |T|             
+# Robust                -2.052              0.0402              
+# 
+# 
+# P-values of binomial tests (H0: p=0.5).
+# 
+# Window Length / 2          <c     >=c    P>|T|
+# 8.608                      55      15    0.0000
+# 9.859                      63      15    0.0000
+# 11.111                     69      15    0.0000
+# 12.363                     83      15    0.0000
+# 13.614                     96      15    0.0000
+# 14.866                    106      15    0.0000
+# 16.118                    118      15    0.0000
+# 17.370                    127      15    0.0000
+# 18.621                    133      15    0.0000
+# 19.873                    146      15    0.0000
+# Warning messages:
+# 1: In summary.CJMrddensity(rddensity(X = d$x, c = 0)) :
+#   Bandwidth hr greater than the range of the data.
+# 2: In summary.CJMrddensity(rddensity(X = d$x, c = 0)) :
+#   Bandwidth h may be too small.
+# 3: In summary.CJMrddensity(rddensity(X = d$x, c = 0)) :
+#   There are repeated observations. Point estimates and standard errors have been adjusted. Use option massPoints=FALSE to suppress this feature.
+summary(rddensity(X = d$x, c = 0))
+# 
+# Manipulation testing using local polynomial density estimation.
+# 
+# Number of obs =       543
+# Model =               unrestricted
+# Kernel =              triangular
+# BW method =           estimated
+# VCE method =          jackknife
+# 
+# c = 0                 Left of c           Right of c          
+# Number of obs         528                 15                  
+# Eff. Number of obs    146                 15                  
+# Order est. (p)        2                   2                   
+# Order bias (q)        3                   3                   
+# BW est. (h)           19.873              19.873              
+# 
+# Method                T                   P > |T|             
+# Robust                -2.052              0.0402              
+# 
+# 
+# P-values of binomial tests (H0: p=0.5).
+# 
+# Window Length / 2          <c     >=c    P>|T|
+# 8.608                      55      15    0.0000
+# 9.859                      63      15    0.0000
+# 11.111                     69      15    0.0000
+# 12.363                     83      15    0.0000
+# 13.614                     96      15    0.0000
+# 14.866                    106      15    0.0000
+# 16.118                    118      15    0.0000
+# 17.370                    127      15    0.0000
+# 18.621                    133      15    0.0000
+# 19.873                    146      15    0.0000
+# Warning messages:
+# 1: In summary.CJMrddensity(rddensity(X = d$x, c = 0)) :
+#   Bandwidth hr greater than the range of the data.
+# 2: In summary.CJMrddensity(rddensity(X = d$x, c = 0)) :
+#   Bandwidth h may be too small.
+# 3: In summary.CJMrddensity(rddensity(X = d$x, c = 0)) :
+#   There are repeated observations. Point estimates and standard errors have been adjusted. Use option massPoints=FALSE to suppress this feature.
+write.csv(d, "elementary_rdd_with_gain.csv", row.names = FALSE)

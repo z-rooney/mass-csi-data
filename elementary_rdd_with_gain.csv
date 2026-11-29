@@ -1,0 +1,544 @@
+"org","name","district","type_2025","title1","csi_2025","index_2025","pctile_2025","run","below","tgt_2025","tgt_2026","index_2026","pctile_2026","x","gain"
+"01370040","Kelly Elementary","Holyoke","ES","Title I School",1,2.54,1,-8.6075,1,40,63,2.885,1,8.6075,23
+"01370070","H.B. Lawrence School","Holyoke","ES","Title I School",1,3.08,1,-8.0675,1,37,40,6.57,2,8.0675,3
+"02770005","Charlton Street","Southbridge","ES","Title I School",1,3.74625,1,-7.40125,1,42,85,5.55,1,7.40125,43
+"02810120","Lincoln","Springfield","ES","Title I School",1,4.74,1,-6.4075,1,60,36,4.81,1,6.4075,-24
+"01490040","Francis M Leahy","Lawrence","ES","Title I School",1,5.095,2,-6.0525,1,63,54,6.035,1,6.0525,-9
+"00440001","Dr W Arnone Community School","Brockton","ES","Title I School",1,6.21,2,-4.9375,1,61,56,7.54,2,4.9375,-5
+"02810045","William N. DeBerry","Springfield","ES","Title I School",1,6.25,2,-4.8975,1,40,77,16.015,8,4.8975,37
+"01490022","Gerard A. Guilmette","Lawrence","ES","Title I School",1,7.36,2,-3.7875,1,50,43,7.82,2,3.7875,-7
+"01490048","Oliver Elementary School","Lawrence","ES","Title I School",1,7.945,2,-3.2025,1,57,49,6.775,2,3.2025,-8
+"02770020","West Street","Southbridge","ES","Title I School",1,8.135,3,-3.0125,1,49,63,10.885,4,3.0125,14
+"00350390","Blackstone Elementary School","Boston","ES","Title I School",1,8.595,3,-2.5525,1,59,86,15.67,8,2.5525,27
+"02810025","Brightwood","Springfield","ES","Title I School",1,9.505,3,-1.6425,1,43,72,14.74,7,1.6425,29
+"01000055","Harmony Grove Elementary","Framingham","ES","Title I School",1,10.31,4,-0.837500000000002,1,63,39,8.595,2,0.837500000000002,-24
+"01490009","Arlington Elementary","Lawrence","ES","Title I School",1,10.53,4,-0.6175,1,39,26,7.335,2,0.6175,-13
+"00350072","Ellis Elementary School","Boston","ES","Title I School",1,10.855,4,-0.2925,1,39,72,20.585,13,0.2925,33
+"00350376","King Elementary School","Boston","ES","Title I School",0,11.575,5,0.427499999999998,0,37,68,9.49,3,-0.427499999999998,31
+"02360105","Silvio O Conte Community","Pittsfield","ES","Title I School",0,11.945,5,0.797499999999999,0,42,13,8.71,3,-0.797499999999999,-29
+"00350366","Russell Elementary School","Boston","ES","Title I School",0,12.205,5,1.0575,0,19,65,21.295,14,-1.0575,46
+"00970340","McKay Elementary School","Fitchburg","ES","Title I School",0,12.265,5,1.1175,0,48,65,14.175,6,-1.1175,17
+"01370060","Maurice A Donahue Elementary","Holyoke","ES","Title I School",0,12.62,5,1.4725,0,46,78,17.06,10,-1.4725,32
+"01370025","Morgan Full Service Community School","Holyoke","ES","Title I School",0,12.72,5,1.5725,0,59,58,13.675,6,-1.5725,-1
+"00350298","Clap Elementary School","Boston","ES","Title I School",0,13.1425,6,1.995,0,17,49,18.185,10,-1.995,32
+"01000035","Barbieri Elementary","Framingham","ES","Title I School",0,13.34,6,2.1925,0,56,42,9.915,3,-2.1925,-14
+"02010045","Sgt Wm H Carney Academy","New Bedford","ES","Title I School",0,13.385,6,2.2375,0,41,40,14.395,7,-2.2375,-1
+"02010050","John B Devalles","New Bedford","ES","Title I School",0,13.495,6,2.3475,0,48,16,15.435,8,-2.3475,-32
+"00440055","Gilmore Elementary School","Brockton","ES","Title I School",0,13.825,6,2.6775,0,52,52,12.26,5,-2.6775,0
+"02360065","Crosby","Pittsfield","ES","Title I School",0,13.93375,6,2.78625,0,38,56,21.26,13,-2.78625,18
+"01630035","Cobbet Elementary","Lynn","ES","Title I School",0,13.975,6,2.8275,0,48,58,15.065,7,-2.8275,10
+"01630060","Ingalls","Lynn","ES","Title I School",0,14.305,6,3.1575,0,53,56,11.105,4,-3.1575,3
+"00350268","Dever Elementary School","Boston","ES","Title I School",0,14.33,6,3.1825,0,78,65,26.07,19,-3.1825,-13
+"00440078","Oscar F Raymond","Brockton","ES","Title I School",0,14.355,7,3.2075,0,63,59,16.045,9,-3.2075,-4
+"02810085","Benjamin Swan Elementary","Springfield","ES","Title I School",0,14.48,7,3.3325,0,40,89,20.05,12,-3.3325,49
+"03480115","Grafton Street","Worcester","ES","Title I School",0,14.68,7,3.5325,0,51,40,13.4,6,-3.5325,-11
+"01370045","E N White Elementary","Holyoke","ES","Title I School",0,14.7,7,3.5525,0,47,38,13.8,6,-3.5525,-9
+"02360055","Morningside Community School","Pittsfield","ES","Title I School",0,14.765,7,3.6175,0,51,37,12.75,5,-3.6175,-14
+"03480053","City View","Worcester","ES","Title I School",0,14.8,7,3.6525,0,37,73,14.09,6,-3.6525,36
+"02010010","Charles S Ashley","New Bedford","ES","Title I School",0,15.09,8,3.9425,0,39,74,21.81,14,-3.9425,35
+"03480052","Worcester Dual Language Magnet School","Worcester","ES","Title I School",0,15.11,8,3.9625,0,38,80,20.515,13,-3.9625,42
+"01030001","Gardner Elementary School","Gardner","ES","Title I School",0,15.155,8,4.0075,0,24,73,13.865,6,-4.0075,49
+"01630040","Wm P Connery","Lynn","ES","Title I School",0,15.305,8,4.1575,0,68,48,11.125,4,-4.1575,-20
+"01000050","Miriam F McCarthy School","Framingham","ES","Title I School",0,15.315,8,4.1675,0,60,35,11.63,4,-4.1675,-25
+"00950065","William S Greene","Fall River","ES","Title I School",0,15.46,8,4.3125,0,52,41,16.275,9,-4.3125,-11
+"00350122","Conley Elementary School","Boston","ES","Title I School",0,15.51,8,4.3625,0,36,76,19.795,12,-4.3625,40
+"00440110","Downey","Brockton","ES","Title I School",0,15.59,8,4.4425,0,53,58,13.865,6,-4.4425,5
+"02010078","Hayden/McFadden","New Bedford","ES","Title I School",0,15.935,8,4.7875,0,30,67,19.08,11,-4.7875,37
+"00440010","Brookfield","Brockton","ES","Title I School",0,16.03,9,4.8825,0,26,77,18.6,11,-4.8825,51
+"03480030","Woodland Academy","Worcester","ES","Title I School",0,16.045,9,4.8975,0,48,51,15.94,8,-4.8975,3
+"01000006","Brophy","Framingham","ES","Title I School",0,16.16,9,5.0125,0,67,25,14.055,6,-5.0125,-42
+"01700025","Richer","Marlborough","ES","Title I School",0,16.225,9,5.0775,0,14,83,23.735,16,-5.0775,69
+"00350375","Edison Elementary School","Boston","ES","Title I School",0,16.8,9,5.6525,0,53,69,18.78,11,-5.6525,16
+"02010070","Irwin M. Jacobs Elementary School","New Bedford","ES","Title I School",0,16.835,9,5.6875,0,56,36,11.985,5,-5.6875,-20
+"06150020","Athol Community Elementary School","Athol-Royalston","ES","Title I School",0,16.89125,10,5.74375,0,22,18,12.5525,5,-5.74375,-4
+"03480240","Union Hill School","Worcester","ES","Title I School",0,16.965,10,5.8175,0,33,62,19.06,11,-5.8175,29
+"00350014","Shaw-Taylor Elementary School","Boston","ES","Title I School",0,17.2,10,6.0525,0,28,55,13.54,6,-6.0525,27
+"00440045","Hancock","Brockton","ES","Title I School",0,17.395,10,6.2475,0,49,30,15.745,8,-6.2475,-19
+"01140035","Newton School","Greenfield","ES","Title I School",0,17.485,10,6.3375,0,15,36,12.95375,5,-6.3375,21
+"00570035","George F. Kelly Elementary","Chelsea","ES","Title I School",0,17.58,10,6.4325,0,46,73,25.56,19,-6.4325,27
+"02010125","Thomas R Rodman","New Bedford","ES","Title I School",0,17.74,10,6.5925,0,10,8,12.295,5,-6.5925,-2
+"02010075","Ellen R Hathaway","New Bedford","ES","Title I School",0,17.805,11,6.6575,0,35,92,31.87,26,-6.6575,57
+"03480055","Clark St Community","Worcester","ES","Title I School",0,17.82,11,6.6725,0,63,39,14.595,7,-6.6725,-24
+"00610050","Fairview Elementary","Chicopee","ES","Title I School",0,17.84,11,6.6925,0,42,40,17.29625,10,-6.6925,-2
+"01630005","Washington Elementary School","Lynn","ES","Title I School",0,17.88,11,6.7325,0,67,31,13.345,6,-6.7325,-36
+"00350304","Mason Elementary School","Boston","ES","Title I School",0,17.91,11,6.7625,0,56,92,24.25,17,-6.7625,36
+"03480280","Vernon Hill School","Worcester","ES","Title I School",0,18.01,11,6.8625,0,47,48,15.87,8,-6.8625,1
+"01370015","Lt Elmer J McMahon Elementary","Holyoke","ES","Title I School",0,18.26,11,7.1125,0,61,81,23.825,16,-7.1125,20
+"00350328","Kenny Elementary School","Boston","ES","Title I School",0,18.655,11,7.5075,0,67,50,19.89,12,-7.5075,-17
+"03480035","Burncoat Street","Worcester","ES","Title I School",0,18.83,12,7.6825,0,47,63,22.73,15,-7.6825,16
+"02930015","James L. Mulcahey Elementary School","Taunton","ES","Title I School",0,18.865,12,7.7175,0,55,56,26.465,19,-7.7175,1
+"00570040","Frank M Sokolowski Elementary","Chelsea","ES","Title I School",0,18.945,12,7.7975,0,39,63,21.08,13,-7.7975,24
+"01600015","Greenhalge","Lowell","ES","Title I School",0,19.49,12,8.3425,0,74,81,22.97,15,-8.3425,7
+"01630045","E J Harrington","Lynn","ES","Title I School",0,19.96,12,8.8125,0,39,38,15.23,7,-8.8125,-1
+"06740050","Sheffield Elementary School","Gill-Montague","ES","Title I School",0,20.315,13,9.1675,0,43,24,11.2025,4,-9.1675,-19
+"04810550","Boston Renaissance Charter Public School","Boston Renaissance Charter Public (District)","ES","Title I School",0,20.435,13,9.2875,0,47,60,24.535,17,-9.2875,13
+"01490004","South Lawrence East Elementary School","Lawrence","ES","Title I School",0,20.505,13,9.3575,0,57,26,21.37,14,-9.3575,-31
+"02440040","Martin E Young Elementary","Randolph","ES","Title I School",0,20.52,13,9.3725,0,36,41,16.43,9,-9.3725,5
+"02290027","William A Welch Sr","Peabody","ES","Title I School",0,20.58,13,9.4325,0,51,72,27.685,21,-9.4325,21
+"00950009","Carlton M. Viveiros Elementary School","Fall River","ES","Title I School",0,20.65,13,9.5025,0,52,42,18.45,10,-9.5025,-10
+"03480095","Elm Park Community","Worcester","ES","Title I School",0,20.73,13,9.5825,0,72,78,24.575,17,-9.5825,6
+"02010095","Abraham Lincoln","New Bedford","ES","Title I School",0,21.16,14,10.0125,0,39,29,18.455,11,-10.0125,-10
+"03480110","Gates Lane","Worcester","ES","Title I School",0,21.235,14,10.0875,0,41,20,15.35,8,-10.0875,-21
+"35190205","Worcester Cultural Academy Charter Public School","Worcester Cultural Academy Charter Public School (District)","ES","Title I School",0,21.4,14,10.2525,0,83,34,14.24,7,-10.2525,-49
+"01630050","Robert L Ford","Lynn","ES","Title I School",0,21.495,14,10.3475,0,75,66,24.24,17,-10.3475,-9
+"02580030","Horace Mann Laboratory","Salem","ES","Title I School",0,21.775,14,10.6275,0,10,88,33.61,29,-10.6275,78
+"01630030","Julia F Callahan","Lynn","ES","Title I School",0,21.945,14,10.7975,0,40,42,20.28,12,-10.7975,2
+"03480215","Rice Square","Worcester","ES","Title I School",0,22.83,15,11.6825,0,63,55,20.45,12,-11.6825,-8
+"00350227","Mather Elementary School","Boston","ES","Title I School",0,22.845,15,11.6975,0,24,49,23.365,15,-11.6975,25
+"01630020","Brickett Elementary","Lynn","ES","Title I School",0,22.89,15,11.7425,0,43,12,17.395,10,-11.7425,-31
+"02810050","Hiram L Dorman","Springfield","ES","Title I School",0,22.95,15,11.8025,0,8,35,16.05,9,-11.8025,27
+"02480025","Abraham Lincoln","Revere","ES","Title I School",0,23.04,15,11.8925,0,39,66,25.445,18,-11.8925,27
+"02150015","North Brookfield Elementary","North Brookfield","ES","Title I School",0,23.07375,15,11.92625,0,31,59,34.91625,30,-11.92625,28
+"02440018","J F Kennedy Elementary","Randolph","ES","Title I School",0,23.095,15,11.9475,0,54,38,20.59,13,-11.9475,-16
+"01000045","Mary E Stapleton Elementary","Framingham","ES","Title I School",0,23.215,16,12.0675,0,62,47,19.185,11,-12.0675,-15
+"04920005","Martin Luther King, Jr. Charter School of Excellence","Martin Luther King, Jr. Charter School of Excellence (District)","ES","Title I School",0,23.225,16,12.0775,0,69,50,20.9,13,-12.0775,-19
+"02810035","Daniel B Brunton","Springfield","ES","Title I School",0,23.2625,16,12.115,0,41,63,27.17625,20,-12.115,22
+"02230010","Fisher Hill School","Orange","ES","Title I School",0,23.32,16,12.1725,0,25,57,23.08375,15,-12.1725,32
+"04070405","Dudley Street Neighborhood Charter School","Dudley Street Neighborhood Charter School (District)","ES","Title I School",0,23.395,16,12.2475,0,49,75,29.495,22,-12.2475,26
+"03480050","Chandler Elementary Community","Worcester","ES","Title I School",0,23.45,16,12.3025,0,37,57,21.3,14,-12.3025,20
+"00950011","Mary Fonseca Elementary School","Fall River","ES","Title I School",0,23.51,16,12.3625,0,75,60,22.305,14,-12.3625,-15
+"07670040","Wire Village School","Spencer-E Brookfield","ES","Title I School",0,23.62,17,12.4725,0,15,65,24.015,17,-12.4725,50
+"00350370","Trotter Elementary School","Boston","ES","Title I School",0,23.62,17,12.4725,0,61,60,23.685,16,-12.4725,-1
+"03480210","Quinsigamond","Worcester","ES","Title I School",0,23.805,17,12.6575,0,51,56,25.155,18,-12.6575,5
+"02430090","Snug Harbor Community School","Quincy","ES","Title I School",0,23.92,17,12.7725,0,43,66,27.85,21,-12.7725,23
+"02810055","Rebecca M Johnson","Springfield","ES","Title I School",0,24.075,17,12.9275,0,39,80,27.845,21,-12.9275,41
+"03480160","Lincoln Street","Worcester","ES","Title I School",0,24.1,17,12.9525,0,26,22,20.55,13,-12.9525,-4
+"02930027","Elizabeth Pole","Taunton","ES","Title I School",0,24.15,17,13.0025,0,58,39,20.075,12,-13.0025,-19
+"00440002","Mary E. Baker School","Brockton","ES","Title I School",0,24.24,17,13.0925,0,71,49,23.55,16,-13.0925,-22
+"00350360","Channing Elementary School","Boston","ES","Title I School",0,24.305,18,13.1575,0,51,42,23.04,15,-13.1575,-9
+"00350231","Perkins Elementary School","Boston","ES","Title I School",0,24.38,18,13.2325,0,36,21,18.655,11,-13.2325,-15
+"00200050","Barnstable United Elementary School","Barnstable","ES","Title I School",0,24.615,18,13.4675,0,63,48,23.56,16,-13.4675,-15
+"01630070","Lincoln-Thomson","Lynn","ES","Title I School",0,24.62,18,13.4725,0,42,65,29.475,22,-13.4725,23
+"03250045","Westfield River Elementary School","Westfield","ES","Title I School",0,24.7,18,13.5525,0,19,22,23.78,16,-13.5525,3
+"03360080","William Seach","Weymouth","ES","Title I School",0,25.015,18,13.8675,0,33,89,33.195,28,-13.8675,56
+"03430050","Toy Town Elementary","Winchendon","ES","Title I School",0,25.05375,18,13.90625,0,56,39,25.51625,18,-13.90625,-17
+"01070010","Beeman Memorial","Gloucester","ES","Title I School",0,25.255,18,14.1075,0,29,35,20.82,13,-14.1075,6
+"01490053","Edward F. Parthum","Lawrence","ES","Title I School",0,25.545,19,14.3975,0,69,31,19.515,12,-14.3975,-38
+"00350154","Chittick Elementary School","Boston","ES","Title I School",0,25.61,19,14.4625,0,14,14,15.895,8,-14.4625,0
+"00350016","Mattahunt Elementary School","Boston","ES","Title I School",0,25.675,19,14.5275,0,59,32,23.94,16,-14.5275,-27
+"00350138","Holmes Elementary School","Boston","ES","Title I School",0,25.8,19,14.6525,0,64,65,35.445,31,-14.6525,1
+"02810110","Kensington International School","Springfield","ES","Title I School",0,25.855,19,14.7075,0,26,81,40.7,38,-14.7075,55
+"01490075","John K Tarbox","Lawrence","ES","Title I School",0,25.925,19,14.7775,0,56,57,30.145,24,-14.7775,1
+"02100005","Bridge Street","Northampton","ES","Title I School",0,25.945,19,14.7975,0,39,60,26.7825,20,-14.7975,21
+"03480026","Wawecus Road School","Worcester","ES","Title I School",0,26.21,20,15.0625,0,42,56,31.9,26,-15.0625,14
+"02290010","Thomas Carroll","Peabody","ES","Title I School",0,26.27,20,15.1225,0,57,60,26.98,20,-15.1225,3
+"01600010","Joseph McAvinnue","Lowell","ES","Title I School",0,26.35,20,15.2025,0,59,14,22.09,14,-15.2025,-45
+"00970043","Reingold Elementary","Fitchburg","ES","Title I School",0,26.62,20,15.4725,0,31,30,17.56,10,-15.4725,-1
+"00350167","UP Academy Holland","Boston","ES","Title I School",0,26.66,20,15.5125,0,90,78,35.965,32,-15.5125,-12
+"02010063","Alfred J Gomes","New Bedford","ES","Title I School",0,26.74,20,15.5925,0,66,37,16.825,9,-15.5925,-29
+"01600050","John J Shaughnessy","Lowell","ES","Title I School",0,26.89,20,15.7425,0,75,63,29.595,23,-15.7425,-12
+"03470005","Goodyear Elementary School","Woburn","ES","Title I School",0,27.045,20,15.8975,0,44,61,29.935,23,-15.8975,17
+"02930057","H H Galligan","Taunton","ES","Title I School",0,27.075,20,15.9275,0,32,94,37.1,34,-15.9275,62
+"03480060","Columbus Park","Worcester","ES","Title I School",0,27.11,21,15.9625,0,58,98,36.51,33,-15.9625,40
+"00950145","Samuel Watson","Fall River","ES","Title I School",0,27.225,21,16.0775,0,77,71,36.19,32,-16.0775,-6
+"03060005","Wales Elementary","Wales","ES","Title I School",0,27.23,21,16.0825,0,29,43,30.09875,24,-16.0825,14
+"03490010","R. H. Conwell","Worthington","ES","Title I School",0,27.285,21,16.1375,0,15,38,26.03875,19,-16.1375,23
+"01630095","Edward A Sisson","Lynn","ES","Title I School",0,27.37,21,16.2225,0,34,76,31.655,26,-16.2225,42
+"02810065","Glenwood","Springfield","ES","Title I School",0,27.49,22,16.3425,0,58,31,30.765,25,-16.3425,-27
+"00610015","Bowe","Chicopee","ES","Title I School",0,27.78,22,16.6325,0,72,38,25.525,18,-16.6325,-34
+"00950013","Letourneau Elementary School","Fall River","ES","Title I School",0,28.095,22,16.9475,0,47,82,36.335,33,-16.9475,35
+"00440017","John F Kennedy","Brockton","ES","Title I School",0,28.225,22,17.0775,0,41,43,22.025,14,-17.0775,2
+"02010140","Betsey B Winslow","New Bedford","ES","Title I School",0,28.32625,22,17.17875,0,26,73,36.6925,33,-17.17875,47
+"03160015","Park Avenue Elementary","Webster","ES","Title I School",0,28.4,23,17.2525,0,67,44,25.71,19,-17.2525,-23
+"00350141","O'Donnell Elementary School","Boston","ES","Title I School",0,28.505,23,17.3575,0,54,72,35.515,31,-17.3575,18
+"01140010","Federal Street School","Greenfield","ES","Title I School",0,28.72375,23,17.57625,0,83,58,35.44875,31,-17.57625,-25
+"02930007","Edmund Hatch Bennett","Taunton","ES","Title I School",0,28.83,23,17.6825,0,31,29,25.21875,18,-17.6825,-2
+"02810020","Samuel Bowles","Springfield","ES","Title I School",0,28.85625,23,17.70875,0,60,84,42.535,41,-17.70875,24
+"02200005","Balch","Norwood","ES","Title I School",0,29.025,23,17.8775,0,55,51,30.105,24,-17.8775,-4
+"01490018","Robert Frost","Lawrence","ES","Title I School",0,29.48,23,18.3325,0,30,33,26.615,19,-18.3325,3
+"03480202","Norrback Avenue","Worcester","ES","Title I School",0,29.645,24,18.4975,0,61,48,29.865,23,-18.4975,-13
+"01280054","Pentucket Lake Elementary","Haverhill","ES","Title I School",0,30.005,24,18.8575,0,60,41,25.795,19,-18.8575,-19
+"01070030","East Veterans Elementary School","Gloucester","ES","Title I School",0,30.08,24,18.9325,0,19,50,30.095,24,-18.9325,31
+"00960020","Mullen-Hall","Falmouth","ES","Title I School",0,30.115,24,18.9675,0,16,71,30.33,24,-18.9675,55
+"01630016","A Drewicz Elementary","Lynn","ES","Title I School",0,30.145,24,18.9975,0,61,50,24.745,17,-18.9975,-11
+"02110001","Atkinson","North Andover","ES","Title I School",0,30.25,24,19.1025,0,51,56,35.185,31,-19.1025,5
+"03470055","Malcolm White","Woburn","ES","Title I School",0,30.31,24,19.1625,0,52,64,37.2,34,-19.1625,12
+"02580010","Bentley Academy Innovation School","Salem","ES","Title I School",0,30.395,24,19.2475,0,60,18,25.545,19,-19.2475,-42
+"07200020","Templeton Elementary School","Narragansett","ES","Title I School",0,30.49,25,19.3425,0,65,84,38.9275,35,-19.3425,19
+"07780005","Warren Elementary","Quaboag Regional","ES","Title I School",0,30.6625,25,19.515,0,19,14,23.45375,16,-19.515,-5
+"00350062","Guild Elementary School","Boston","ES","Title I School",0,30.73,25,19.5825,0,16,78,35.29,31,-19.5825,62
+"02930008","Joseph C Chamberlain","Taunton","ES","Title I School",0,30.8475,25,19.7,0,22,10,25.26,18,-19.7,-12
+"06850005","Hawlemont Regional","Hawlemont","ES","Title I School",0,30.90125,25,19.75375,0,30,74,38.21,35,-19.75375,44
+"00350302","Adams Elementary School","Boston","ES","Title I School",0,30.925,25,19.7775,0,57,50,31.31,26,-19.7775,-7
+"02270008","Old Mill Pond","Palmer","ES","Title I School",0,31.09125,25,19.94375,0,47,35,31.315,26,-19.94375,-12
+"01760068","John J McGlynn Elementary School","Medford","ES","Title I School",0,31.1,25,19.9525,0,41,68,33.035,28,-19.9525,27
+"02810100","Indian Orchard Elementary","Springfield","ES","Title I School",0,31.175,26,20.0275,0,76,11,24.335,17,-20.0275,-65
+"01700008","Francis J Kane","Marlborough","ES","Title I School",0,31.215,26,20.0675,0,31,85,36.51,33,-20.0675,54
+"02810160","Sumner Avenue","Springfield","ES","Title I School",0,31.61,26,20.4625,0,41,63,36.045,32,-20.4625,22
+"02090008","Colegrove Park Elementary","North Adams","ES","Title I School",0,31.65,26,20.5025,0,63,37,25.5,18,-20.5025,-26
+"00350088","Everett Elementary School","Boston","ES","Title I School",0,31.66,26,20.5125,0,53,45,35.945,32,-20.5125,-8
+"00910030","Erving Elementary","Erving","ES","Title I School",0,32.35,26,21.2025,0,36,79,50.235,51,-21.2025,43
+"02480003","A. C. Whelan Elementary School","Revere","ES","Title I School",0,32.59,27,21.4425,0,42,34,26.765,20,-21.4425,-8
+"03470065","Mary D Altavesta","Woburn","ES","Title I School",0,32.62,27,21.4725,0,40,70,34.655,30,-21.4725,30
+"03080040","Northeast Elementary School","Waltham","ES","Title I School",0,32.62,27,21.4725,0,31,68,35.325,31,-21.4725,37
+"02260005","Clara Barton","Oxford","ES","Title I School",0,32.705,27,21.5575,0,58,44,35.87875,32,-21.5575,-14
+"03480100","Goddard School/Science Technical","Worcester","ES","Title I School",0,32.815,27,21.6675,0,75,50,32.885,27,-21.6675,-25
+"02810165","Arthur T Talmadge","Springfield","ES","Title I School",0,32.855,28,21.7075,0,57,26,26.77875,20,-21.7075,-31
+"01600075","S Christa McAuliffe Elementary","Lowell","ES","Title I School",0,32.915,28,21.7675,0,38,65,36.21,33,-21.7675,27
+"00070010","Charles C Cashman Elementary","Amesbury","ES","Title I School",0,33.075,28,21.9275,0,18,60,35.08875,31,-21.9275,42
+"01630055","Hood","Lynn","ES","Title I School",0,33.085,28,21.9375,0,73,49,33.53,29,-21.9375,-24
+"00050303","Roberta G. Doering School","Agawam","ES","Title I School",0,33.09875,28,21.95125,0,21,62,35.925,32,-21.95125,41
+"01700020","Goodnow Brothers Elementary School","Marlborough","ES","Title I School",0,33.105,28,21.9575,0,58,39,33.23,28,-21.9575,-19
+"02810185","Washington","Springfield","ES","Title I School",0,33.38,28,22.2325,0,39,13,26.88,20,-22.2325,-26
+"02810145","Mary O Pottenger","Springfield","ES","Title I School",0,33.395,28,22.2475,0,13,76,39.505,36,-22.2475,63
+"02810030","Elias Brookings","Springfield","ES","Title I School",0,33.435,29,22.2875,0,44,83,41.375,40,-22.2875,39
+"03480177","Francis J McGrath Elementary","Worcester","ES","Title I School",0,33.54,29,22.3925,0,59,89,43.225,42,-22.3925,30
+"01610665","Harris Brook Elementary School","Ludlow","ES","Title I School",0,33.6,29,22.4525,0,35,23,31.065,25,-22.4525,-12
+"02810015","Thomas M Balliet","Springfield","ES","Title I School",0,33.865,29,22.7175,0,49,47,29.86,23,-22.7175,-2
+"03080050","Thomas R Plympton Elementary School","Waltham","ES","Title I School",0,33.875,29,22.7275,0,74,34,29.915,23,-22.7275,-40
+"02780020","Mosier","South Hadley","ES","Title I School",0,33.9825,29,22.835,0,30,44,32.59375,27,-22.835,14
+"00350264","Kennedy Patrick J Elementary School","Boston","ES","Title I School",0,34.125,29,22.9775,0,78,33,30.22,24,-22.9775,-45
+"03250033","Munger Hill","Westfield","ES","Title I School",0,34.55,30,23.4025,0,33,52,28.215,21,-23.4025,19
+"02290005","Captain Samuel Brown","Peabody","ES","Title I School",0,34.58875,30,23.44125,0,56,34,29.2275,22,-23.44125,-22
+"02100029","R. K. Finn Ryan Road","Northampton","ES","Title I School",0,34.6075,30,23.46,0,4,73,46.55875,47,-23.46,69
+"01530010","Frances Drake School","Leominster","ES","Title I School",0,34.815,30,23.6675,0,69,77,44.205,43,-23.6675,8
+"07650035","Undermountain","Southern Berkshire","ES","Title I School",0,34.855,30,23.7075,0,21,40,37.71,34,-23.7075,19
+"02810140","Mary M Lynch","Springfield","ES","Title I School",0,34.9075,31,23.76,0,56,28,35.79125,32,-23.76,-28
+"01970020","Nantucket Intermediate School","Nantucket","ES","Title I School",0,35.075,31,23.9275,0,51,73,38.625,35,-23.9275,22
+"03470043","Shamrock","Woburn","ES","Title I School",0,35.295,31,24.1475,0,38,69,46.015,45,-24.1475,31
+"01720035","Quashnet School","Mashpee","ES","Title I School",0,35.4525,31,24.305,0,48,53,42.375,41,-24.305,5
+"03480230","Tatnuck","Worcester","ES","Title I School",0,35.56,31,24.4125,0,40,44,30.27,24,-24.4125,4
+"00440065","Louis F Angelo Elementary","Brockton","ES","Title I School",0,35.595,31,24.4475,0,58,39,32.99,28,-24.4475,-19
+"02290016","John E. McCarthy","Peabody","ES","Title I School",0,35.69375,31,24.54625,0,7,46,33.7275,29,-24.54625,39
+"01530030","Northwest","Leominster","ES","Title I School",0,35.755,31,24.6075,0,65,43,30.34,24,-24.6075,-22
+"00950005","North End Elementary","Fall River","ES","Title I School",0,35.835,31,24.6875,0,48,59,38.145,34,-24.6875,11
+"01600036","Pawtucketville Memorial","Lowell","ES","Title I School",0,35.855,32,24.7075,0,35,56,35.17,31,-24.7075,21
+"01700030","Charles Jaworek School","Marlborough","ES","Title I School",0,35.885,32,24.7375,0,55,51,34.515,30,-24.7375,-4
+"00350181","Tynan Elementary School","Boston","ES","Title I School",0,35.885,32,24.7375,0,14,43,28.195,21,-24.7375,29
+"01600080","Charlotte M Murkland Elementary","Lowell","ES","Title I School",0,36.085,32,24.9375,0,66,57,36.135,32,-24.9375,-9
+"03090305","Ware Middle School","Ware","ES","Title I School",0,36.30375,32,25.15625,0,39,23,23.39625,15,-25.15625,-16
+"02810155","Mary M Walsh","Springfield","ES","Title I School",0,36.38,32,25.2325,0,54,67,46.405,46,-25.2325,13
+"00770015","Douglas Elementary School","Douglas","ES","Title I School",0,36.42375,32,25.27625,0,56,42,38.92125,35,-25.27625,-14
+"02480035","Staff Sargent James J. Hill Elementary School","Revere","ES","Title I School",0,36.59,33,25.4425,0,56,67,38.445,35,-25.4425,11
+"02180060","Henri A. Yelle","Norton","ES","Title I School",0,36.88875,33,25.74125,0,31,41,38.82375,35,-25.74125,10
+"03480220","Roosevelt","Worcester","ES","Title I School",0,36.905,33,25.7575,0,47,40,36.86,33,-25.7575,-7
+"03080065","Henry Whittemore Elementary School","Waltham","ES","Title I School",0,36.97,33,25.8225,0,80,67,39.72,37,-25.8225,-13
+"00350200","Harvard-Kent Elementary School","Boston","ES","Title I School",0,37.075,34,25.9275,0,26,53,41.515,40,-25.9275,27
+"02010105","Carlos Pacheco","New Bedford","ES","Title I School",0,37.28,34,26.1325,0,56,34,34.04,29,-26.1325,-22
+"02850025","Joseph H Gibbons","Stoughton","ES","Title I School",0,37.64,34,26.4925,0,56,55,40.37,38,-26.4925,-1
+"00970016","Crocker Elementary","Fitchburg","ES","Title I School",0,37.7,34,26.5525,0,55,13,30.515,25,-26.5525,-42
+"01510005","Leicester Elementary","Leicester","ES","Title I School",0,37.725,34,26.5775,0,53,44,41.51,40,-26.5775,-9
+"00730010","Avery","Dedham","ES","Title I School",0,37.82,34,26.6725,0,53,43,34.525,30,-26.6725,-10
+"00710010","Highlands","Danvers","ES","Title I School",0,37.88625,35,26.73875,0,60,17,27.475,20,-26.73875,-43
+"00050025","William P. Sapelli Elementary","Agawam","ES","Title I School",0,38.435,35,27.2875,0,35,66,46.62,47,-27.2875,31
+"02390010","Hedge","Plymouth","ES","Title I School",0,38.55,35,27.4025,0,66,71,45.12,44,-27.4025,5
+"03100017","Wareham Elementary School","Wareham","ES","Title I School",0,38.61375,35,27.46625,0,47,59,39.845,37,-27.46625,12
+"01280067","Silver Hill Elementary School","Haverhill","ES","Title I School",0,38.655,35,27.5075,0,39,56,33.955,29,-27.5075,17
+"00440003","Manthala George Jr. School","Brockton","ES","Title I School",0,38.72,35,27.5725,0,56,56,41.05,39,-27.5725,0
+"00610003","Barry","Chicopee","ES","Title I School",0,38.84,35,27.6925,0,49,46,33.125,28,-27.6925,-3
+"02120030","Community","North Attleborough","ES","Title I School",0,38.92,36,27.7725,0,41,71,42.315,41,-27.7725,30
+"03320025","Memorial","West Springfield","ES","Title I School",0,38.97,36,27.8225,0,85,42,34.185,29,-27.8225,-43
+"01140025","Discovery School at Four Corners","Greenfield","ES","Title I School",0,39.11,36,27.9625,0,61,47,29.39125,22,-27.9625,-14
+"01280075","Tilton","Haverhill","ES","Title I School",0,39.22,36,28.0725,0,31,26,29.185,22,-28.0725,-5
+"01760140","Missituk Elementary School","Medford","ES","Title I School",0,39.245,36,28.0975,0,59,39,47.19,48,-28.0975,-20
+"01600027","Moody Elementary","Lowell","ES","Title I School",0,39.255,36,28.1075,0,75,46,45.87,45,-28.1075,-29
+"00960005","East Falmouth Elementary","Falmouth","ES","Title I School",0,39.2975,36,28.15,0,90,64,43.06875,41,-28.15,-26
+"02580015","Carlton","Salem","ES","Title I School",0,39.35625,36,28.20875,0,13,53,42.7975,41,-28.20875,40
+"02620060","Belmonte STEAM Academy","Saugus","ES","Title I School",0,39.37,36,28.2225,0,42,36,39.45,36,-28.2225,-6
+"02440020","North Randolph Elementary School","Randolph","ES","Title I School",0,39.58,36,28.4325,0,14,64,42.735,41,-28.4325,50
+"03480045","Canterbury","Worcester","ES","Title I School",0,39.66,37,28.5125,0,56,12,31,25,-28.5125,-44
+"02390005","Cold Spring","Plymouth","ES","Title I School",0,39.74,37,28.5925,0,55,37,39.825,37,-28.5925,-18
+"07170005","Buckland-Shelburne Regional","Mohawk Trail","ES","Title I School",0,39.75,37,28.6025,0,47,51,39.6925,37,-28.6025,4
+"00360030","Bourne Intermediate School","Bourne","ES","Title I School",0,39.81625,37,28.66875,0,62,33,30.97375,25,-28.66875,-29
+"01600020","Abraham Lincoln","Lowell","ES","Title I School",0,39.845,37,28.6975,0,60,46,33.455,28,-28.6975,-14
+"03320007","Philip G Coburn","West Springfield","ES","Title I School",0,39.865,37,28.7175,0,51,83,46.145,46,-28.7175,32
+"02810115","Liberty","Springfield","ES","Title I School",0,40.065,37,28.9175,0,88,56,30.985,25,-28.9175,-32
+"00350180","Winthrop Elementary School","Boston","ES","Title I School",0,40.155,37,29.0075,0,79,8,22.3,14,-29.0075,-71
+"00180010","Ralph D Butler","Avon","ES","Title I School",0,40.315,38,29.1675,0,33,54,39.63,36,-29.1675,21
+"00950130","Spencer Borden","Fall River","ES","Title I School",0,40.34,38,29.1925,0,37,44,33.09,28,-29.1925,7
+"01910030","Granite Valley School","Monson","ES","Title I School",0,40.41,38,29.2625,0,46,51,40.18625,37,-29.2625,5
+"00610022","Litwin","Chicopee","ES","Title I School",0,40.5425,38,29.395,0,36,64,41.845,40,-29.395,28
+"02440015","Margaret L Donovan","Randolph","ES","Title I School",0,40.565,38,29.4175,0,67,22,30.73,25,-29.4175,-45
+"00050030","James Clark School","Agawam","ES","Title I School",0,40.59,38,29.4425,0,19,58,44.115,43,-29.4425,39
+"01280008","Bradford Elementary","Haverhill","ES","Title I School",0,40.885,38,29.7375,0,74,63,52.23,54,-29.7375,-11
+"02580070","Witchcraft Heights","Salem","ES","Title I School",0,40.915,38,29.7675,0,67,61,38.835,35,-29.7675,-6
+"01630100","Tracy","Lynn","ES","Title I School",0,41.075,39,29.9275,0,53,56,36.94,33,-29.9275,3
+"01820010","Mary K. Goode Elementary School","Middleborough","ES","Title I School",0,41.30125,39,30.15375,0,28,65,44.8975,44,-30.15375,37
+"02010020","Elwyn G Campbell","New Bedford","ES","Title I School",0,41.31,39,30.1625,0,69,10,34.51,30,-30.1625,-59
+"01410030","C A Farley","Hudson","ES","Title I School",0,41.565,39,30.4175,0,67,41,30.5,24,-30.4175,-26
+"00950140","James Tansey","Fall River","ES","Title I School",0,41.66375,39,30.51625,0,21,9,34.4275,30,-30.51625,-12
+"02810195","German Gerena Community School","Springfield","ES","Title I School",0,41.735,39,30.5875,0,64,59,40.22,37,-30.5875,-5
+"07800030","John H Duval","Whitman-Hanson","ES","Title I School",0,41.865,39,30.7175,0,47,18,30.305,24,-30.7175,-29
+"02480056","Garfield Elementary School","Revere","ES","Title I School",0,41.9,39,30.7525,0,85,56,39.325,36,-30.7525,-29
+"00790035","Brookside Elementary","Dracut","ES","Title I School",0,42.10625,40,30.95875,0,27,76,49.445,50,-30.95875,49
+"00610040","Lambert-Lavoie","Chicopee","ES","Title I School",0,42.1675,40,31.02,0,58,40,42.30375,41,-31.02,-18
+"02480050","Paul Revere","Revere","ES","Title I School",0,42.18,40,31.0325,0,45,30,34.845,30,-31.0325,-15
+"00350166","Kennedy John F Elementary School","Boston","ES","Title I School",0,42.535,40,31.3875,0,44,54,43.425,42,-31.3875,10
+"03480140","Jacob Hiatt Magnet","Worcester","ES","Title I School",0,42.54,40,31.3925,0,59,39,36.48,33,-31.3925,-20
+"01280026","Golden Hill","Haverhill","ES","Title I School",0,43.045,40,31.8975,0,77,33,40.41,38,-31.8975,-44
+"07170010","Colrain Central","Mohawk Trail","ES","Title I School",0,43.1325,40,31.985,0,79,54,43.93875,42,-31.985,-25
+"03480175","May Street","Worcester","ES","Title I School",0,43.25,41,32.1025,0,45,56,44.765,44,-32.1025,11
+"01820008","Henry B. Burkland Elementary School","Middleborough","ES","Title I School",0,43.285,41,32.1375,0,28,9,35.655,32,-32.1375,-19
+"02010130","Jireh Swift","New Bedford","ES","Title I School",0,43.295,41,32.1475,0,85,21,43.155,42,-32.1475,-64
+"07280015","Swift River","New Salem-Wendell","ES","Title I School",0,43.55125,41,32.40375,0,64,61,45.54,45,-32.40375,-3
+"00350100","Mendell Elementary School","Boston","ES","Title I School",0,43.93,41,32.7825,0,44,74,43.095,41,-32.7825,30
+"03250075","Westfield Intermediate School","Westfield","ES","Title I School",0,43.955,42,32.8075,0,44,26,39.975,37,-32.8075,-18
+"06720143","Littleville Elementary School","Gateway","ES","Title I School",0,43.96625,42,32.81875,0,57,23,46.30875,46,-32.81875,-34
+"00350278","Bates Elementary School","Boston","ES","Title I School",0,43.975,42,32.8275,0,18,70,55.235,58,-32.8275,52
+"07500008","Northfield Elementary","Pioneer Valley","ES","Title I School",0,44.01,42,32.8625,0,53,38,44.37,43,-32.8625,-15
+"03320030","Mittineague","West Springfield","ES","Title I School",0,44.02625,42,32.87875,0,13,36,39.72375,37,-32.87875,23
+"02950023","John F. Ryan","Tewksbury","ES","Title I School",0,44.2125,42,33.065,0,25,43,46.32875,46,-33.065,18
+"06250300","Williams Intermediate School","Bridgewater-Raynham","ES","Title I School",0,44.34,42,33.1925,0,43,41,41.125,39,-33.1925,-2
+"02010015","Elizabeth Carter Brooks","New Bedford","ES","Title I School",0,44.445,42,33.2975,0,32,22,44.655,43,-33.2975,-10
+"02200025","Charles J Prescott","Norwood","ES","Title I School",0,44.47,42,33.3225,0,14,26,46.1,46,-33.3225,12
+"02920020","Joseph G Luther","Swansea","ES","Title I School",0,44.54875,43,33.40125,0,69,37,48.14875,48,-33.40125,-32
+"00940010","East Fairhaven","Fairhaven","ES","Title I School",0,44.62625,43,33.47875,0,38,46,41.405,40,-33.47875,8
+"03250036","Paper Mill","Westfield","ES","Title I School",0,44.6625,43,33.515,0,59,63,49.715,51,-33.515,4
+"03480020","Belmont Street Community","Worcester","ES","Title I School",0,44.745,43,33.5975,0,62,33,40.09,37,-33.5975,-29
+"02140001","Northbridge Elementary School","Northbridge","ES","Title I School",0,44.815,43,33.6675,0,47,66,47.49,48,-33.6675,19
+"01600055","Washington","Lowell","ES","Title I School",0,44.89,43,33.7425,0,56,31,45.585,45,-33.7425,-25
+"01500025","Lee Elementary","Lee","ES","Title I School",0,45.0075,44,33.86,0,44,80,57.58875,61,-33.86,36
+"02810010","Edward P. Boland School","Springfield","ES","Title I School",0,45.37,44,34.2225,0,54,53,42.575,41,-34.2225,-1
+"01600040","Peter W Reilly","Lowell","ES","Title I School",0,45.41,44,34.2625,0,78,33,36.02,32,-34.2625,-45
+"06100025","Briggs Elementary","Ashburnham-Westminster","ES","Title I School",0,45.41,44,34.2625,0,58,32,39.295,36,-34.2625,-26
+"06160002","Page Hilltop Elementary School","Ayer Shirley School District","ES","Title I School",0,45.64,45,34.4925,0,42,70,53.56,55,-34.4925,28
+"03250040","Southampton Road","Westfield","ES","Title I School",0,45.6525,45,34.505,0,29,10,41.065,39,-34.505,-19
+"03480235","Thorndyke Road","Worcester","ES","Title I School",0,45.75,45,34.6025,0,79,51,48.445,49,-34.6025,-28
+"00490090","Fletcher/Maynard Academy","Cambridge","ES","Title I School",0,45.87375,45,34.72625,0,54,59,44.06,43,-34.72625,5
+"02810068","Glickman Elementary","Springfield","ES","Title I School",0,46.01,45,34.8625,0,58,12,31.65,26,-34.8625,-46
+"03480200","Nelson Place","Worcester","ES","Title I School",0,46.085,45,34.9375,0,27,43,45.24,44,-34.9375,16
+"02010123","Casimir Pulaski","New Bedford","ES","Title I School",0,46.10625,45,34.95875,0,61,34,41.16,39,-34.95875,-27
+"02930010","East Taunton Elementary","Taunton","ES","Title I School",0,46.11,45,34.9625,0,44,58,45.84625,45,-34.9625,14
+"03310030","Westport Elementary","Westport","ES","Title I School",0,46.16125,46,35.01375,0,43,53,42.86625,41,-35.01375,10
+"06350035","Kittredge","Central Berkshire","ES","Title I School",0,46.19,46,35.0425,0,45,92,54.8925,57,-35.0425,47
+"00160050","Peter Thacher Elementary School","Attleboro","ES","Title I School",0,46.295,46,35.1475,0,51,42,50.69,52,-35.1475,-9
+"00160045","Hill-Roberts Elementary School","Attleboro","ES","Title I School",0,46.435,46,35.2875,0,47,8,41.055,39,-35.2875,-39
+"00050010","Clifford M Granger","Agawam","ES","Title I School",0,46.48125,46,35.33375,0,49,94,59.96,63,-35.33375,45
+"02200020","John P Oldham","Norwood","ES","Title I School",0,46.51,46,35.3625,0,44,23,41.71,40,-35.3625,-21
+"00730045","Riverdale","Dedham","ES","Title I School",0,46.54625,46,35.39875,0,38,67,50.275,52,-35.39875,29
+"02200010","Cornelius M Callahan","Norwood","ES","Title I School",0,46.67,46,35.5225,0,9,21,43.91,42,-35.5225,12
+"02890005","Sunderland Elementary","Sunderland","ES","Title I School",0,46.68625,46,35.53875,0,24,12,39.875,37,-35.53875,-12
+"00350135","Grew Elementary School","Boston","ES","Title I School",0,46.74375,46,35.59625,0,97,98,56.4,59,-35.59625,1
+"01630085","Sewell-Anderson","Lynn","ES","Title I School",0,46.75,47,35.6025,0,28,33,31.68,26,-35.6025,5
+"03460020","Arthur T. Cummings Elementary School","Winthrop","ES","Title I School",0,46.775,47,35.6275,0,38,62,46.175,46,-35.6275,24
+"06500005","Dighton Elementary","Dighton-Rehoboth","ES","Title I School",0,46.96125,47,35.81375,0,33,72,51.265,52,-35.81375,39
+"07530030","Ruggles Lane","Quabbin","ES","Title I School",0,46.97625,47,35.82875,0,41,58,45.53875,45,-35.82875,17
+"00610065","Streiber Memorial School","Chicopee","ES","Title I School",0,47.05375,47,35.90625,0,13,19,40.6425,38,-35.90625,6
+"00570030","Edgar F. Hooks Elementary","Chelsea","ES","Title I School",0,47.105,47,35.9575,0,93,54,46.76,47,-35.9575,-39
+"01070050","West Parish","Gloucester","ES","Title I School",0,47.3825,48,36.235,0,43,71,48.8975,49,-36.235,28
+"03360050","Frederick C Murphy","Weymouth","ES","Title I School",0,47.42,48,36.2725,0,60,65,54.845,57,-36.2725,5
+"02810023","Milton Bradley School","Springfield","ES","Title I School",0,47.425,48,36.2775,0,58,53,46.565,47,-36.2775,-5
+"07530005","Hardwick Elementary","Quabbin","ES","Title I School",0,47.615,48,36.4675,0,35,36,45.06625,44,-36.4675,1
+"02810175","Alice B Beal Elementary","Springfield","ES","Title I School",0,47.74,48,36.5925,0,87,35,44.995,44,-36.5925,-52
+"07730015","Salisbury Elementary","Triton","ES","Title I School",0,47.75625,48,36.60875,0,62,65,56.30625,59,-36.60875,3
+"02810075","Frank H Freedman","Springfield","ES","Title I School",0,47.92,48,36.7725,0,57,20,46.66,47,-36.7725,-37
+"00490035","King Open","Cambridge","ES","Title I School",0,47.99125,48,36.84375,0,39,48,51.525,53,-36.84375,9
+"07170020","Sanderson Academy","Mohawk Trail","ES","Title I School",0,48.0425,48,36.895,0,37,54,55.27,58,-36.895,17
+"00710015","Great Oak","Danvers","ES","Title I School",0,48.11,49,36.9625,0,36,22,35.4725,31,-36.9625,-14
+"00480035","Francis Wyman Elementary","Burlington","ES","Title I School",0,48.345,49,37.1975,0,24,61,49.25,50,-37.1975,37
+"00640050","Clinton Elementary","Clinton","ES","Title I School",0,48.455,49,37.3075,0,82,47,41.615,40,-37.3075,-35
+"02310003","Bryantville Elementary","Pembroke","ES","Title I School",0,48.60125,49,37.45375,0,31,41,50.1875,51,-37.45375,10
+"01850090","Woodland","Milford","ES","Title I School",0,48.61,49,37.4625,0,83,56,44.9,44,-37.4625,-27
+"01860025","Raymond E. Shaw Elementary","Millbury","ES","Title I School",0,48.69875,49,37.55125,0,25,54,52.1325,53,-37.55125,29
+"07660315","Powder Mill School","Southwick-Tolland-Granville Regional School District","ES","Title I School",0,48.72,49,37.5725,0,36,28,44.71375,43,-37.5725,-8
+"02010040","James B Congdon","New Bedford","ES","Title I School",0,48.74,49,37.5925,0,64,63,62.36,65,-37.5925,-1
+"07780010","West Brookfield Elementary","Quaboag Regional","ES","Title I School",0,48.7425,49,37.595,0,69,67,55.0025,57,-37.595,-2
+"00520015","Carver Elementary School","Carver","ES","Title I School",0,48.79125,50,37.64375,0,54,49,49.885,51,-37.64375,-5
+"03080005","William F. Stanley Elementary School","Waltham","ES","Title I School",0,49.235,50,38.0875,0,62,51,43.41,42,-38.0875,-11
+"07670008","East Brookfield Elementary","Spencer-E Brookfield","ES","Title I School",0,49.3525,50,38.205,0,42,59,54.1875,56,-38.205,17
+"02950030","Center Elementary School","Tewksbury","ES","Title I School",0,49.515,50,38.3675,0,46,53,53.865,56,-38.3675,7
+"02510060","Phelps Elementary School","Rockland","ES","Title I School",0,49.54,50,38.3925,0,46,70,52.92,54,-38.3925,24
+"00930015","Webster School","Everett","ES","Title I School",0,49.565,50,38.4175,0,72,53,50.505,52,-38.4175,-19
+"03480185","Midland Street","Worcester","ES","Title I School",0,49.645,51,38.4975,0,70,70,58.28,61,-38.4975,0
+"00350237","Mozart Elementary School","Boston","ES","Title I School",0,49.67625,51,38.52875,0,68,79,64.06375,68,-38.52875,11
+"03230305","Howard School","West Bridgewater","ES","Title I School",0,49.72125,51,38.57375,0,37,30,42.5075,41,-38.57375,-7
+"02010135","William H Taylor","New Bedford","ES","Title I School",0,50.225,51,39.0775,0,20,58,56.425,59,-39.0775,38
+"02810125","Mary A. Dryden Veterans Memorial School","Springfield","ES","Title I School",0,50.44,52,39.2925,0,58,40,47.345,48,-39.2925,-18
+"01630090","Capt William G Shoemaker","Lynn","ES","Title I School",0,50.53,52,39.3825,0,20,22,41.805,40,-39.3825,2
+"03480225","Worcester Arts Magnet School","Worcester","ES","Title I School",0,50.595,52,39.4475,0,37,90,59.805,63,-39.4475,53
+"07350005","Spaulding Memorial","North Middlesex","ES","Title I School",0,50.61,52,39.4625,0,15,32,52.1025,53,-39.4625,17
+"01050010","Penn Brook","Georgetown","ES","Title I School",0,50.62625,52,39.47875,0,28,61,52.3975,54,-39.47875,33
+"00790045","George H. Englesby Elementary School","Dracut","ES","Title I School",0,50.74625,52,39.59875,0,46,65,51.965,53,-39.59875,19
+"02430035","Lincoln-Hancock Community School","Quincy","ES","Title I School",0,50.8,52,39.6525,0,68,39,46.595,47,-39.6525,-29
+"03360060","Thomas V Nash","Weymouth","ES","Title I School",0,50.92875,52,39.78125,0,48,43,44.055,42,-39.78125,-5
+"00610020","Bowie","Chicopee","ES","Title I School",0,51.085,52,39.9375,0,55,56,52.77,54,-39.9375,1
+"00160035","Thomas Willett Elementary School","Attleboro","ES","Title I School",0,51.185,53,40.0375,0,59,26,44.11,43,-40.0375,-33
+"07500006","Bernardston Elementary","Pioneer Valley","ES","Title I School",0,51.23,53,40.0825,0,37,50,49.58,50,-40.0825,13
+"02520005","Rockport Elementary","Rockport","ES","Title I School",0,51.2875,53,40.14,0,23,32,43.3475,42,-40.14,9
+"03480136","Heard Street","Worcester","ES","Title I School",0,51.365,53,40.2175,0,31,54,49.74,51,-40.2175,23
+"01530025","Johnny Appleseed","Leominster","ES","Title I School",0,51.4,53,40.2525,0,46,73,56.365,59,-40.2525,27
+"00400033","Archie T Morrison","Braintree","ES","Title I School",0,51.415,53,40.2675,0,17,21,46.66,47,-40.2675,4
+"03010020","Tyngsborough Elementary","Tyngsborough","ES","Title I School",0,51.515,53,40.3675,0,58,54,55.085,57,-40.3675,-4
+"02810180","Warner","Springfield","ES","Title I School",0,51.54875,53,40.40125,0,92,16,56.44,59,-40.40125,-76
+"00310026","Hajjar Elementary","Billerica","ES","Title I School",0,51.55,53,40.4025,0,25,21,40.545,38,-40.4025,-4
+"02850010","Helen Hansen Elementary","Stoughton","ES","Title I School",0,51.6325,54,40.485,0,40,58,48.27875,49,-40.485,18
+"02430055","Clifford H Marshall Elementary","Quincy","ES","Title I School",0,52.24,54,41.0925,0,37,13,45.885,45,-41.0925,-24
+"01450020","Kingston Intermediate","Kingston","ES","Title I School",0,52.3,54,41.1525,0,44,54,51.24,52,-41.1525,10
+"07120002","Harwich Elementary School","Monomoy Regional School District","ES","Title I School",0,52.36875,54,41.22125,0,57,66,55.78375,58,-41.22125,9
+"00570025","William A Berkowitz Elementary","Chelsea","ES","Title I School",0,52.375,54,41.2275,0,65,41,46.03,45,-41.2275,-24
+"02810190","White Street","Springfield","ES","Title I School",0,52.5,54,41.3525,0,63,46,48.44,49,-41.3525,-17
+"06650015","George R Austin Intermediate School","Freetown-Lakeville","ES","Title I School",0,52.5275,54,41.38,0,39,60,54.17,56,-41.38,21
+"00160040","Hyman Fine Elementary School","Attleboro","ES","Title I School",0,52.675,55,41.5275,0,68,46,54.155,56,-41.5275,-22
+"03250025","Highland","Westfield","ES","Title I School",0,52.73,55,41.5825,0,75,76,56.5,59,-41.5825,1
+"00170030","Swanson Road Intermediate School","Auburn","ES","Title I School",0,52.81625,55,41.66875,0,33,58,54.2,56,-41.66875,25
+"06580005","Dudley Elementary","Dudley-Charlton Reg","ES","Title I School",0,52.855,55,41.7075,0,53,32,40.48375,38,-41.7075,-21
+"00050020","Benjamin J Phelps","Agawam","ES","Title I School",0,52.9175,55,41.77,0,61,24,51.88875,53,-41.77,-37
+"01600002","Dr Gertrude Bailey","Lowell","ES","Title I School",0,53.02,55,41.8725,0,70,31,49.69,50,-41.8725,-39
+"01110004","East Meadow","Granby","ES","Title I School",0,53.10125,56,41.95375,0,56,63,55.74125,58,-41.95375,7
+"02480013","Beachmont Veterans Memorial School","Revere","ES","Title I School",0,53.28,56,42.1325,0,44,56,48.4,49,-42.1325,12
+"00610090","Gen John J Stefanik","Chicopee","ES","Title I School",0,53.445,56,42.2975,0,66,34,52.56,54,-42.2975,-32
+"02910025","Swampscott Elementary School","Swampscott","ES","Title I School",0,53.8,56,42.6525,0,18,29,53.78,56,-42.6525,11
+"02390011","Federal Furnace School","Plymouth","ES","Title I School",0,53.8075,56,42.66,0,30,82,56.5625,60,-42.66,52
+"07350035","Varnum Brook","North Middlesex","ES","Title I School",0,54.1775,56,43.03,0,27,43,56.1,58,-43.03,16
+"02580003","Bates","Salem","ES","Title I School",0,54.2,57,43.0525,0,68,60,51.775,53,-43.0525,-8
+"03360085","Ralph Talbot","Weymouth","ES","Title I School",0,54.415,57,43.2675,0,28,35,49.13125,50,-43.2675,7
+"01600030","Charles W Morey","Lowell","ES","Title I School",0,54.66,57,43.5125,0,44,85,58.32,62,-43.5125,41
+"00960305","Morse Pond School","Falmouth","ES","Title I School",0,54.665,57,43.5175,0,26,30,49.48125,50,-43.5175,4
+"01620025","Turkey Hill Elementary School","Lunenburg","ES","Title I School",0,55.51125,58,44.36375,0,60,39,51.34625,52,-44.36375,-21
+"01270005","Hatfield Elementary","Hatfield","ES","Title I School",0,55.63625,58,44.48875,0,59,37,55.02,57,-44.48875,-22
+"00740015","Deerfield Elementary","Deerfield","ES","Title I School",0,55.72375,58,44.57625,0,52,43,49.97875,51,-44.57625,-9
+"00790030","Greenmont Avenue","Dracut","ES","Title I School",0,55.89625,58,44.74875,0,28,35,51.43,52,-44.74875,7
+"00350156","Otis Elementary School","Boston","ES","Title I School",0,55.93,58,44.7825,0,73,58,54.39,56,-44.7825,-15
+"01690005","Sippican","Marion","ES","Title I School",0,56.2,59,45.0525,0,47,22,48.2425,49,-45.0525,-25
+"03080001","Dual Language School","Waltham","ES","Title I School",0,56.215,59,45.0675,0,52,23,53.305,55,-45.0675,-29
+"01870005","Clyde F Brown","Millis","ES","Title I School",0,56.2375,59,45.09,0,29,55,61.66875,64,-45.09,26
+"00310015","Parker","Billerica","ES","Title I School",0,56.28875,59,45.14125,0,24,22,44.725,44,-45.14125,-2
+"02810080","Frederick Harris","Springfield","ES","Title I School",0,56.3,59,45.1525,0,97,70,60.685,64,-45.1525,-27
+"06980020","Essex Elementary","Manchester Essex Regional","ES","Title I School",0,56.345,59,45.1975,0,31,70,64.70625,69,-45.1975,39
+"01710015","Daniel Webster","Marshfield","ES","Title I School",0,56.6,59,45.4525,0,33,51,58.18,61,-45.4525,18
+"01330018","John F Kennedy","Holbrook","ES","Title I School",0,56.775,60,45.6275,0,56,66,58.24,61,-45.6275,10
+"00870010","Mapleshade","East Longmeadow","ES","Title I School",0,57.09375,60,45.94625,0,67,50,52.74125,54,-45.94625,-17
+"00160001","A. Irvin Studley Elementary School","Attleboro","ES","Title I School",0,57.78,61,46.6325,0,40,67,56.98,60,-46.6325,27
+"00960015","Teaticket","Falmouth","ES","Title I School",0,58.56375,61,47.41625,0,65,36,46.62375,47,-47.41625,-29
+"00270010","Berkley Community School","Berkley","ES","Title I School",0,58.605,61,47.4575,0,45,23,56.68875,60,-47.4575,-22
+"02850014","Joseph R Dawe Jr Elementary","Stoughton","ES","Title I School",0,58.61,61,47.4625,0,64,91,66.835,70,-47.4625,27
+"00410010","Eddy Elementary","Brewster","ES","Title I School",0,58.8525,62,47.705,0,62,40,62.5875,66,-47.705,-22
+"00850005","Eastham Elementary","Eastham","ES","Title I School",0,59.00125,62,47.85375,0,58,41,63.64125,67,-47.85375,-17
+"02850020","Richard L. Wilkins Elementary School","Stoughton","ES","Title I School",0,59.015,62,47.8675,0,37,58,59.845,63,-47.8675,21
+"06180035","Muddy Brook Regional Elementary School","Berkshire Hills","ES","Title I School",0,59.05375,62,47.90625,0,47,89,64.2925,68,-47.90625,42
+"00080020","Fort River Elementary","Amherst","ES","Title I School",0,59.235,62,48.0875,0,60,41,56.655,60,-48.0875,-19
+"02040030","Edward G. Molin Elementary School","Newburyport","ES","Title I School",0,59.3675,62,48.22,0,54,42,58.07,61,-48.22,-12
+"02100020","Jackson Street","Northampton","ES","Title I School",0,59.49625,62,48.34875,0,33,44,60.07125,63,-48.34875,11
+"06250050","Laliberte Elementary School","Bridgewater-Raynham","ES","Title I School",0,60.19125,63,49.04375,0,43,61,56.45875,59,-49.04375,18
+"07250010","Mary Rowlandson Elementary","Nashoba","ES","Title I School",0,60.295,63,49.1475,0,31,57,62.7025,66,-49.1475,26
+"01350005","Holland Elementary","Holland","ES","Title I School",0,60.3225,63,49.175,0,59,70,63.89375,67,-49.175,11
+"02100025","Leeds","Northampton","ES","Title I School",0,60.81125,63,49.66375,0,61,33,60.9625,64,-49.66375,-28
+"06350005","Becket Washington School","Central Berkshire","ES","Title I School",0,61.2375,64,50.09,0,20,62,59.05375,62,-50.09,42
+"06350025","Craneville","Central Berkshire","ES","Title I School",0,61.30375,64,50.15625,0,57,60,57.84625,61,-50.15625,3
+"02430075","Francis W Parker","Quincy","ES","Title I School",0,61.51,64,50.3625,0,82,32,58.25,61,-50.3625,-50
+"00560025","Charles D Harrington","Chelmsford","ES","Title I School",0,61.54,65,50.3925,0,35,32,55.14,57,-50.3925,-3
+"00480015","Memorial","Burlington","ES","Title I School",0,61.81,65,50.6625,0,41,57,61.6,64,-50.6625,16
+"00720030","George H Potter","Dartmouth","ES","Title I School",0,62.47125,65,51.32375,0,37,29,52.67,54,-51.32375,-8
+"03360065","Lawrence W Pingree","Weymouth","ES","Title I School",0,62.75,66,51.6025,0,86,19,61.2075,64,-51.6025,-67
+"03070010","Boyden","Walpole","ES","Title I School",0,62.81125,66,51.66375,0,61,58,65.01,69,-51.66375,-3
+"03050015","Woodville School","Wakefield","ES","Title I School",0,62.89625,66,51.74875,0,39,50,60.02875,63,-51.74875,11
+"02730015","South","Somerset","ES","Title I School",0,62.945,66,51.7975,0,35,25,49.485,50,-51.7975,-10
+"02500005","Rochester Memorial","Rochester","ES","Title I School",0,63.00125,66,51.85375,0,60,46,63.565,67,-51.85375,-14
+"02870005","Burgess Elementary","Sturbridge","ES","Title I School",0,63.69375,67,52.54625,0,57,59,67.89875,72,-52.54625,2
+"00350243","Hale Elementary School","Boston","ES","Title I School",0,63.745,67,52.5975,0,61,81,71.525,76,-52.5975,20
+"00880025","Richardson Olmsted School","Easton","ES","Title I School",0,63.82125,67,52.67375,0,41,35,63.26,67,-52.67375,-6
+"00720040","James M. Quinn School","Dartmouth","ES","Title I School",0,63.86,67,52.7125,0,63,33,54.5625,56,-52.7125,-30
+"00140015","David Mindess","Ashland","ES","Title I School",0,64.015,67,52.8675,0,65,60,65.45,70,-52.8675,-5
+"01710025","Martinson Elementary","Marshfield","ES","Title I School",0,64.175,67,53.0275,0,50,44,53.74,55,-53.0275,-6
+"07750027","Houghton Elementary","Wachusett","ES","Title I School",0,64.6225,68,53.475,0,53,45,70.45625,75,-53.475,-8
+"00080050","Wildwood Elementary","Amherst","ES","Title I School",0,64.745,68,53.5975,0,57,39,67.845,72,-53.5975,-18
+"03480145","Lake View","Worcester","ES","Title I School",0,64.76,68,53.6125,0,90,28,68.53,73,-53.6125,-62
+"01440015","Winthrop","Ipswich","ES","Title I School",0,64.9075,68,53.76,0,26,59,69.24875,73,-53.76,33
+"02110020","Thomson","North Andover","ES","Title I School",0,64.95625,68,53.80875,0,50,59,63.88,67,-53.80875,9
+"06800030","Soule Road","Hampden-Wilbraham","ES","Title I School",0,65.0275,68,53.88,0,68,44,62.005,65,-53.88,-24
+"01890020","Tucker","Milton","ES","Title I School",0,65.14875,69,54.00125,0,35,61,67.19875,71,-54.00125,26
+"00450005","Brookfield Elementary","Brookfield","ES","Title I School",0,65.52,69,54.3725,0,47,59,67.4975,71,-54.3725,12
+"02400010","Dennett Elementary","Plympton","ES","Title I School",0,65.54375,69,54.39625,0,48,52,64.64625,69,-54.39625,4
+"07750060","Glenwood Elementary School","Wachusett","ES","Title I School",0,65.6025,69,54.455,0,62,36,58.8575,62,-54.455,-26
+"01980035","Lilja Elementary","Natick","ES","Title I School",0,65.89125,70,54.74375,0,52,57,65.165,69,-54.74375,5
+"00350374","Winship Elementary School","Boston","ES","Title I School",0,65.895,70,54.7475,0,64,46,63.055,66,-54.7475,-18
+"03180005","Wellfleet Elementary","Wellfleet","ES","Title I School",0,65.9325,70,54.785,0,21,86,72.6475,77,-54.785,65
+"02390030","Nathaniel Morton Elementary","Plymouth","ES","Title I School",0,66,70,54.8525,0,88,56,64.235,68,-54.8525,-32
+"01630011","Aborn","Lynn","ES","Title I School",0,66.255,70,55.1075,0,76,31,62.46,65,-55.1075,-45
+"01590025","Wolf Swamp Road","Longmeadow","ES","Title I School",0,66.4125,70,55.265,0,20,41,62.45375,65,-55.265,21
+"06750010","Cutler School","Hamilton-Wenham","ES","Title I School",0,66.4225,70,55.275,0,100,77,76.09,80,-55.275,-23
+"01630075","Lynn Woods","Lynn","ES","Title I School",0,66.46,70,55.3125,0,70,38,56.855,60,-55.3125,-32
+"01180005","Halifax Elementary","Halifax","ES","Title I School",0,66.6275,70,55.48,0,57,61,69.8625,74,-55.48,4
+"06720059","Chester Elementary","Gateway","ES","Title I School",0,66.65625,71,55.50875,0,45,47,70.18625,75,-55.50875,2
+"02650015","Mildred Aitken School","Seekonk","ES","Title I School",0,67.205,71,56.0575,0,31,31,58.17,61,-56.0575,0
+"03220005","Major Edwards Elementary","West Boylston","ES","Title I School",0,68.02,72,56.8725,0,56,62,69.545,74,-56.8725,6
+"02130003","Lincoln Street","Northborough","ES","Title I School",0,68.18375,72,57.03625,0,59,37,67.89625,72,-57.03625,-22
+"03320040","Tatham","West Springfield","ES","Title I School",0,68.2425,72,57.095,0,45,47,61.455,64,-57.095,2
+"01410007","Mulready Elementary","Hudson","ES","Title I School",0,68.48,72,57.3325,0,94,19,60.54,63,-57.3325,-75
+"02340005","Petersham Center","Petersham","ES","Title I School",0,68.52125,72,57.37375,0,76,63,73.11125,78,-57.37375,-13
+"03140020","Hosmer","Watertown","ES","Title I School",0,68.525,72,57.3775,0,42,74,71.285,76,-57.3775,32
+"02070070","Lincoln-Eliot","Newton","ES","Title I School",0,68.54,73,57.3925,0,34,71,73.655,78,-57.3925,37
+"01380010","Memorial","Hopedale","ES","Title I School",0,68.79,73,57.6425,0,71,37,62.58,65,-57.6425,-34
+"03360005","Academy Avenue","Weymouth","ES","Title I School",0,69.22,73,58.0725,0,65,71,70.05,75,-58.0725,6
+"02840030","South","Stoneham","ES","Title I School",0,69.26,73,58.1125,0,21,76,68.955,73,-58.1125,55
+"02130015","Fannie E Proctor","Northborough","ES","Title I School",0,69.44375,73,58.29625,0,88,13,59.2875,62,-58.29625,-75
+"01770015","Burke/Memorial Elementary School","Medway","ES","Title I School",0,70.515,74,59.3675,0,46,55,68.755,73,-59.3675,9
+"01070042","Plum Cove School","Gloucester","ES","Title I School",0,70.595,74,59.4475,0,79,40,64.9325,69,-59.4475,-39
+"01170015","Hadley Elementary","Hadley","ES","Title I School",0,70.67625,74,59.52875,0,74,60,72.935,78,-59.52875,-14
+"03480260","West Tatnuck","Worcester","ES","Title I School",0,70.73,75,59.5825,0,44,65,72.465,77,-59.5825,21
+"07150005","Lanesborough Elementary","Mount Greylock","ES","Title I School",0,71.21375,75,60.06625,0,78,65,69.8525,74,-60.06625,-13
+"07800010","Louise A Conley","Whitman-Hanson","ES","Title I School",0,71.26,75,60.1125,0,63,32,58.765,62,-60.1125,-31
+"00560030","Byam School","Chelmsford","ES","Title I School",0,71.44,75,60.2925,0,50,74,79.585,84,-60.2925,24
+"06000015","McCarthy-Towne School","Acton-Boxborough","ES","Title I School",0,71.48,76,60.3325,0,52,33,68.325,72,-60.3325,-19
+"01520015","Morris","Lenox","ES","Title I School",0,72.16875,76,61.02125,0,33,39,66.9625,71,-61.02125,6
+"02130020","Marion E Zeh","Northborough","ES","Title I School",0,72.2025,76,61.055,0,34,18,63.20625,67,-61.055,-16
+"02710005","Major Howard W. Beal School","Shrewsbury","ES","Title I School",0,72.21875,76,61.07125,0,53,84,79.49375,84,-61.07125,31
+"06800005","Green Meadows Elementary","Hampden-Wilbraham","ES","Title I School",0,72.66875,77,61.52125,0,67,69,75.385,79,-61.52125,2
+"01780020","Lincoln","Melrose","ES","Title I School",0,72.84,77,61.6925,0,71,74,74.28,79,-61.6925,3
+"02750005","William E Norris","Southampton","ES","Title I School",0,72.865,77,61.7175,0,51,61,74.33125,79,-61.7175,10
+"01100200","Millbury Street Elementary School","Grafton","ES","Title I School",0,72.9275,77,61.78,0,61,40,70.5825,75,-61.78,-21
+"02130014","Marguerite E Peaslee","Northborough","ES","Title I School",0,73.41625,78,62.26875,0,58,57,69.59625,74,-62.26875,-1
+"00350286","Quincy Elementary School","Boston","ES","Title I School",0,73.455,78,62.3075,0,91,43,67.585,71,-62.3075,-48
+"00400050","Donald Ross","Braintree","ES","Title I School",0,73.73,78,62.5825,0,43,37,69.2,73,-62.5825,-6
+"01640010","Huckleberry Hill","Lynnfield","ES","Title I School",0,73.96625,78,62.81875,0,43,48,76.2375,80,-62.81875,5
+"01580015","Russell St Elementary","Littleton","ES","Title I School",0,74.15375,79,63.00625,0,37,43,75.40625,79,-63.00625,6
+"02650007","George R Martin","Seekonk","ES","Title I School",0,74.42375,79,63.27625,0,46,35,64.51625,68,-63.27625,-11
+"06000020","C.T. Douglas Elementary School","Acton-Boxborough","ES","Title I School",0,74.42375,79,63.27625,0,73,60,79.175,84,-63.27625,-13
+"00350066","Alighieri Dante Montessori School","Boston","ES","Title I School",0,74.515,79,63.3675,0,59,50,73.23625,78,-63.3675,-9
+"06730010","Florence Roche School","Groton-Dunstable","ES","Title I School",0,74.555,79,63.4075,0,89,49,72.56,77,-63.4075,-40
+"00940030","Leroy Wood","Fairhaven","ES","Title I School",0,74.605,79,63.4575,0,79,69,78.5975,83,-63.4575,-10
+"00500012","Lt Peter M Hansen","Canton","ES","Title I School",0,74.98125,79,63.83375,0,66,56,74.78875,79,-63.83375,-10
+"00500020","Dean S Luce","Canton","ES","Title I School",0,75.27,80,64.1225,0,71,62,72.875,78,-64.1225,-9
+"00500017","John F Kennedy","Canton","ES","Title I School",0,75.525,80,64.3775,0,69,46,75.64375,80,-64.3775,-23
+"07750018","Davis Hill Elementary","Wachusett","ES","Title I School",0,75.6875,80,64.54,0,98,21,66.6625,70,-64.54,-77
+"07740010","Chilmark Elementary","Up-Island Regional","ES","Title I School",0,75.75,80,64.6025,0,78,80,73.35,78,-64.6025,2
+"02460017","J Warren Killam","Reading","ES","Title I School",0,75.95,80,64.8025,0,78,57,70.35125,75,-64.8025,-21
+"03320010","John R Fausey","West Springfield","ES","Title I School",0,76.17125,80,65.02375,0,72,54,69.985,74,-65.02375,-18
+"00380013","Spofford Pond","Boxford","ES","Title I School",0,76.1925,80,65.045,0,50,43,76.14125,80,-65.045,-7
+"02720005","Shutesbury Elementary","Shutesbury","ES","Title I School",0,76.59,81,65.4425,0,70,86,82.39625,87,-65.4425,16
+"00990020","Vincent M Igo Elementary","Foxborough","ES","Title I School",0,76.60625,81,65.45875,0,83,53,76.3825,80,-65.45875,-30
+"02390015","Manomet Elementary","Plymouth","ES","Title I School",0,77.755,82,66.6075,0,70,54,77.895,83,-66.6075,-16
+"06200005","Berlin Memorial School","Berlin-Boylston","ES","Title I School",0,78.1825,82,67.035,0,39,48,72.3525,77,-67.035,9
+"02710015","Calvin Coolidge School","Shrewsbury","ES","Title I School",0,78.22,82,67.0725,0,72,72,77.725,82,-67.0725,0
+"02880015","Israel Loring School","Sudbury","ES","Title I School",0,79.005,83,67.8575,0,60,75,81.76375,86,-67.8575,15
+"03140025","James Russell Lowell","Watertown","ES","Title I School",0,79.31,83,68.1625,0,65,69,82.16,87,-68.1625,4
+"00350215","Bradley Elementary School","Boston","ES","Title I School",0,79.325,84,68.1775,0,81,58,75.575,80,-68.1775,-23
+"01780017","Herbert Clark Hoover","Melrose","ES","Title I School",0,79.37,84,68.2225,0,77,54,76.10375,80,-68.2225,-23
+"00780005","Chickering","Dover","ES","Title I School",0,80.07875,85,68.93125,0,84,94,89.575,94,-68.93125,10
+"02610025","Oak Ridge","Sandwich","ES","Title I School",0,80.0875,85,68.94,0,65,56,78.90875,83,-68.94,-9
+"07100001","Memorial School","Mendon-Upton","ES","Title I School",0,80.11375,85,68.96625,0,63,80,83.52625,89,-68.96625,17
+"00090025","West Elementary","Andover","ES","Title I School",0,80.6675,85,69.52,0,55,69,80.835,85,-69.52,14
+"00430005","Brimfield Elementary","Brimfield","ES","Title I School",0,80.8775,85,69.73,0,78,48,79.475,84,-69.73,-30
+"01980010","Brown","Natick","ES","Title I School",0,81.135,85,69.9875,0,81,79,84.505,90,-69.9875,-2
+"00100055","M Norcross Stratton","Arlington","ES","Title I School",0,82.29,86,71.1425,0,63,89,84.72,90,-71.1425,26
+"03210045","Mill Pond School","Westborough","ES","Title I School",0,82.4,87,71.2525,0,74,79,83.245,88,-71.2525,5
+"01990020","John Eliot","Needham","ES","Title I School",0,82.62375,87,71.47625,0,86,70,82.08,87,-71.47625,-16
+"00030025","Acushnet Elementary School","Acushnet","ES","Title I School",0,82.66875,87,71.52125,0,51,67,83.07,88,-71.52125,16
+"06750007","Bessie Buker Elementary","Hamilton-Wenham","ES","Title I School",0,82.67,87,71.5225,0,89,96,89.0775,94,-71.5225,7
+"03170045","Schofield","Wellesley","ES","Title I School",0,82.91125,88,71.76375,0,77,77,84.165,90,-71.76375,0
+"00100050","Thompson","Arlington","ES","Title I School",0,83.05,88,71.9025,0,79,84,81.41,86,-71.9025,5
+"02240005","Orleans Elementary","Orleans","ES","Title I School",0,83.22,88,72.0725,0,61,23,69.21625,73,-72.0725,-38
+"00230012","Lt Job Lane School","Bedford","ES","Title I School",0,83.31,88,72.1625,0,69,65,82.795,88,-72.1625,-4
+"00100030","Hardy","Arlington","ES","Title I School",0,83.545,88,72.3975,0,75,71,83.2775,88,-72.3975,-4
+"00650005","Deer Hill","Cohasset","ES","Title I School",0,84.46,90,73.3125,0,64,55,77.35,82,-73.3125,-9
+"03350030","Pine Hill Elementary School","Westwood","ES","Title I School",0,86.055,91,74.9075,0,85,91,87.265,93,-74.9075,6
+"03440020","Lynch Elementary","Winchester","ES","Title I School",0,86.19,91,75.0425,0,67,85,88.26,93,-75.0425,18
+"02660005","Cottage Street","Sharon","ES","Title I School",0,86.52,92,75.3725,0,79,88,87.6025,93,-75.3725,9
+"00820004","Alden School","Duxbury","ES","Title I School",0,87.28125,92,76.13375,0,87,55,80.68125,85,-76.13375,-32
+"01730010","Old Hammondtown","Mattapoisett","ES","Title I School",0,87.32375,92,76.17625,0,80,57,80.9525,85,-76.17625,-23
+"02690010","Pine Hill","Sherborn","ES","Title I School",0,87.66,92,76.5125,0,82,62,86.94,92,-76.5125,-20
+"01250005","Hildreth Elementary School","Harvard","ES","Title I School",0,88.14125,93,76.99375,0,90,64,84.975,90,-76.99375,-26
+"00100045","Peirce","Arlington","ES","Title I School",0,88.355,93,77.2075,0,81,80,88.41,93,-77.2075,-1
+"00670005","Alcott","Concord","ES","Title I School",0,89.06625,94,77.91875,0,73,67,77.55875,82,-77.91875,-6
+"03400020","Anne T. Dunphy School","Williamsburg","ES","Title I School",0,89.48875,94,78.34125,0,88,95,92.97,97,-78.34125,7
+"02170003","E Ethel Little School","North Reading","ES","Title I School",0,90.03625,95,78.88875,0,68,79,85.7325,91,-78.88875,11
+"04200205","Benjamin Banneker Charter Public School","Benjamin Banneker Charter Public (District)","ES","Title I School",0,90.42,95,79.2725,0,89,86,90.2425,95,-79.2725,-3
+"02170010","J Turner Hood","North Reading","ES","Title I School",0,91.31125,95,80.16375,0,84,58,84.87875,90,-80.16375,-26
+"03440040","Muraco Elementary","Winchester","ES","Title I School",0,91.51375,96,80.36625,0,95,98,91.72125,96,-80.36625,3
+"03170048","Sprague Elementary School","Wellesley","ES","Title I School",0,92.55375,96,81.40625,0,91,97,93.1075,97,-81.40625,6
+"00090004","High Plain Elementary","Andover","ES","Title I School",0,92.555,96,81.4075,0,89,100,94.24,98,-81.4075,11
+"02660015","Heights Elementary","Sharon","ES","Title I School",0,92.5975,97,81.45,0,85,80,90.8375,95,-81.45,-5
+"01550030","Harrington","Lexington","ES","Title I School",0,92.71,97,81.5625,0,88,75,92.505,97,-81.5625,-13
+"01390015","Hopkins Elementary School","Hopkinton","ES","Title I School",0,93.76125,97,82.61375,0,91,93,93.3375,97,-82.61375,2
+"01550006","Bridge","Lexington","ES","Title I School",0,94.14,98,82.9925,0,96,92,93.72,98,-82.9925,-4
+"03170015","Joseph E Fiske","Wellesley","ES","Title I School",0,95.355,98,84.2075,0,93,95,92.34875,96,-84.2075,2
